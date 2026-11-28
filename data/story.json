@@ -1,0 +1,148 @@
+[
+ {
+  "id": "overview",
+  "title": "Eighty years of releases",
+  "lede": "51 releases from 1946 to 2023: 31 cultivars and 20 germplasm lines or sets.",
+  "body": [
+   "The Raleigh soybean programme has released cultivars for farmers and germplasm for other breeders since the 1940s. Read in order, the releases trace a shift in what southern soybean breeding was for: first adapted, productive varieties; then seed quality and specialty markets; and most recently genes from outside the narrow North American genetic base, and tolerance of drought and flooding.",
+   "The balance between cultivars and germplasm changed with it. Since 2010, 10 of 13 releases have been germplasm: lines released for their genes, to be crossed into other programmes, rather than varieties for planting.",
+   "Each chapter below follows one thread. The gallery shows every release, and the trends page charts the threads over time."
+  ],
+  "releases": []
+ },
+ {
+  "id": "foundations",
+  "title": "Foundations: adapted varieties and borrowed resistance",
+  "lede": "Roanoke, Jackson, Dare, Pickett, Pickett 71 and Ransom.",
+  "body": [
+   "The early releases were productive, southern-adapted varieties. [Roanoke](#r-roanoke) was valued for oil. [Dare](#r-dare) out-yielded Hood and Lee in the Southeast in the early 1960s. These lines did not stay on the shelf: Roanoke, Jackson, Dare and Ransom recur in the pedigrees of the releases that followed, from Holladay and Brim to NC-Raleigh.",
+   "[Pickett](#r-pickett) brought cyst-nematode resistance from the Chinese landrace Peking into a Lee background. [Pickett 71](#r-pickett-71) added Phytophthora resistance. Resistance borrowed from one exotic accession, then backcrossed into adapted material, is a pattern the programme returned to decades later on a much larger scale."
+  ],
+  "releases": [
+   "roanoke",
+   "jackson",
+   "dare",
+   "pickett",
+   "pickett-71",
+   "ransom"
+  ]
+ },
+ {
+  "id": "seed",
+  "title": "Breeding the seed itself: protein, oil and fatty acids",
+  "lede": "Recurrent selection, mutants and specialty oils, 1986-2004.",
+  "body": [
+   "[NC101 to NC112](#r-nc101-to-nc112) documents a long experiment: paired lines from the beginning and end of up to nine cycles of recurrent selection for seed protein. [Prolina](#r-prolina) came out of that work, from a population seeded with high-protein lines; in GRIN's evaluations it carries about 47.5% protein, among the highest of the releases GRIN has evaluated. A parallel population selected for oil produced [N88-480](#r-n88-480), the oil parent of NC-Raleigh.",
+   "The fatty-acid releases include mutants: [C1726 and C1727](#r-c1726-c1727) were found among chemically mutagenised Century plants, in work with Purdue. Low-palmitate sources were combined into [N94-2575](#r-n94-2575) and [C1943](#r-c1943) at about 4% palmitic acid, and [N98-4445A](#r-n98-4445a) reached about 55% oleic acid, above anything in the U.S. collection, without transgenes. [Soyola](#r-soyola) carried reduced linolenic acid into a high-yielding cultivar."
+  ],
+  "releases": [
+   "nc101-to-nc112",
+   "prolina",
+   "n88-480",
+   "c1726-c1727",
+   "n79-2077-12",
+   "n87-2122-4",
+   "n94-2575",
+   "c1943",
+   "n98-4445a",
+   "soyola",
+   "satelite"
+  ]
+ },
+ {
+  "id": "cultivars",
+  "title": "A family of Atlantic-coast cultivars",
+  "lede": "Young, Johnston, Brim, Holladay, Clifford, Graham, NC-Roy, NC-Raleigh and NC-Miller.",
+  "body": [
+   "The productivity cultivars form a family tree. [Holladay](#r-holladay) is N77-179 × Johnston; [NC-Roy](#r-nc-roy) is Holladay × [Brim](#r-brim); [NC-Miller](#r-nc-miller) is Santee × Holladay. [Young](#r-young) is a parent of Brim and, decades later, of the Japanese-derived N6001 and N6002. NC-Roy in turn became the yield check, and the adapted parent, for several 2019 germplasm releases.",
+   "[Graham](#r-graham) stands apart: a quarter of its pedigree is Midwestern, which no other Group V cultivar of its time could claim. It is an early sign of the programme's later interest in widening the genetic base."
+  ],
+  "releases": [
+   "young",
+   "johnston",
+   "brim",
+   "holladay",
+   "clifford",
+   "graham",
+   "nc-roy",
+   "nc-raleigh",
+   "nc-miller"
+  ]
+ },
+ {
+  "id": "soyfoods",
+  "title": "Seed size for soyfoods",
+  "lede": "Natto, tofu and export markets, 1994-2009.",
+  "body": [
+   "[Pearl](#r-pearl) was bred for natto, and from it came a run of small-seeded lines for Japanese food markets: [N7101](#r-n7101), [N7102](#r-n7102), [N7103](#r-n7103), [NC114 and NC115](#r-nc114-and-nc115) and [N8101](#r-n8101). In GRIN's evaluations these weigh about 6-8 g per 100 seeds, against 16-17 g for the large-seeded [N6201](#r-n6201) and [N8001](#r-n8001).",
+   "The large-seed side served tofu and edamame interests: [N6201](#r-n6201) and [N6202](#r-n6202) trace half their pedigree to the Japanese cultivars Nakasennari and Fukuyutaka. Those Japanese genes outlived the soyfood goal: N6202 became a parent of the yield germplasm N6002."
+  ],
+  "releases": [
+   "pearl",
+   "n7101",
+   "n7102",
+   "n7103",
+   "nc114-and-nc115",
+   "n8101",
+   "n6201",
+   "n6202"
+  ]
+ },
+ {
+  "id": "diversity",
+  "title": "Widening the genetic base",
+  "lede": "From PI 416937 in 2000 to a wild-soybean core set; 14 releases with a recorded exotic share.",
+  "body": [
+   "North American soybean descends from a small number of ancestors. [N7001](#r-n7001) (2000) was the first public U.S. cultivar to carry the Japanese landrace PI 416937, half its pedigree. Its descendants carried that lineage forward: [N7002](#r-n7002), [N8001](#r-n8001), [USDA-N8002](#r-n8002) and [USDA-N7005](#r-usda-n7005).",
+   "After 2010 the programme drew on a widening set of sources: the Japanese cultivars Suzuyutaka (N6001), Fukuyutaka and Nakasennari (N6002), Tamahikari (USDA-N6005, -N7004, -N7005) and Blue Side (USDA-N6004), the Korean landrace PI 407859-2 (USDA-N7006), PI 471938 (USDA-N8002), and wild soybean, Glycine soja (the [USDA-Max × Soja Core Set-1](#r-usda-mxs-cs1-1-to-usda-mxs-cs1-17)).",
+   "The exotic share rose with it. No release before 2000 records an exotic share in its article (Pickett's resistance came from Peking by backcrossing). From 2000 the recorded shares run from 25% to 62.5%, and several of these lines matched or beat the adapted checks for yield: evidence that diversity did not have to cost productivity."
+  ],
+  "releases": [
+   "n7001",
+   "n7002",
+   "n8001",
+   "n8002",
+   "n6001",
+   "n6002",
+   "usda-n6004",
+   "usda-n6005",
+   "usda-n7004",
+   "usda-n7005",
+   "usda-n7006",
+   "usda-mxs-cs1-1-to-usda-mxs-cs1-17"
+  ]
+ },
+ {
+  "id": "stress",
+  "title": "Stress: nematodes, drought and flooding",
+  "lede": "Pickett (1965) to USDA-N6006 (2023).",
+  "body": [
+   "Cyst-nematode resistance runs from [Pickett](#r-pickett) to [N7003CN](#r-n7003cn), the first public Group VII cultivar resistant to race 2, the type that dominates in North Carolina.",
+   "Drought became a breeding target with [USDA-N8002](#r-n8002): slow canopy wilting, nitrogen fixation that continues under drought, and water-conserving transpiration. [USDA-N7005](#r-usda-n7005) and [USDA-N7006](#r-usda-n7006) followed, and [USDA-N6006](#r-usda-n6006) added flood tolerance in a high-yielding Group VI line. Several of these traits trace back to the exotic sources described in the previous chapter."
+  ],
+  "releases": [
+   "pickett",
+   "pickett-71",
+   "n7003cn",
+   "n8002",
+   "usda-n7005",
+   "usda-n7006",
+   "usda-n6006"
+  ]
+ },
+ {
+  "id": "nitrogen",
+  "title": "Nitrogen, nutrition and the meal",
+  "lede": "Nitrasoy, USDA-N8002, USDA-N6003LP and USDA-N6005.",
+  "body": [
+   "For a unit built around nitrogen fixation, [Nitrasoy](#r-nitraosy) is the most unusual release: a soybean that cannot nodulate, so it takes up soil nitrogen. It gives growers a legume to plant on fields that receive animal waste, and gives researchers a control for measuring how much fixation contributes to yield.",
+   "Later releases turned to what the seed delivers to livestock. [USDA-N6003LP](#r-usda-n6003lp) has 60% less phytate, so more of its phosphorus is usable by poultry and swine, and [USDA-N6005](#r-usda-n6005) pairs high yield with an estimated 49% meal protein."
+  ],
+  "releases": [
+   "nitraosy",
+   "n8002",
+   "usda-n6003lp",
+   "usda-n6005"
+  ]
+ }
+]

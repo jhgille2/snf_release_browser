@@ -1,0 +1,433 @@
+<title>Raleigh Soybean Releases</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a museum: an entrance wall of seeds on a timeline, then rooms (eras) of exhibit placards, a lineage hall,
+   a trends gallery and the story. Exhibits open as a full placard over the page. */
+:root {
+  --paper: #f2f4ef; --wall: #e6eae1; --card: #fbfcf9; --line: #d3d9cc; --ink: #18221b; --ink-2: #47544a; --ink-3: #78847a;
+  --accent: #2e6b3c; --brass: #9a6b22; --focus: #1f5fae;
+  --e1: #2a78d6; --e2: #eb6834; --e3: #1baf7a; --e4: #6250d6;
+  --heat0: #eef2f8; --heat1: #1f4f8f;
+  --display: "Newsreader", Georgia, "Times New Roman", serif;
+  --body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #111611; --wall: #171d17; --card: #1c231c; --line: #2f3a2f; --ink: #e9eee6; --ink-2: #b6c0b3; --ink-3: #85917f;
+  --accent: #86c492; --brass: #d6a65a; --focus: #7fb0f0;
+  --e1: #5b9be6; --e2: #f08a5d; --e3: #3fc893; --e4: #8a7cf0; --heat0: #1b2230; --heat1: #8fbaf2; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --paper: #111611; --wall: #171d17; --card: #1c231c; --line: #2f3a2f; --ink: #e9eee6; --ink-2: #b6c0b3; --ink-3: #85917f;
+  --accent: #86c492; --brass: #d6a65a; --focus: #7fb0f0;
+  --e1: #5b9be6; --e2: #f08a5d; --e3: #3fc893; --e4: #8a7cf0; --heat0: #1b2230; --heat1: #8fbaf2; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5 }
+a { color: var(--accent) }
+button, input, select { font: inherit; color: var(--ink) }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px }
+.wrap { padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); max-width: 1240px; margin: 0 auto }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; text-wrap: balance; margin: 0; letter-spacing: -.005em }
+h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05 }
+h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.15 }
+h3 { font-size: 1.2rem }
+.label { font-family: var(--mono); font-size: .72rem; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-3) }
+.lede { color: var(--ink-2); max-width: 66ch; font-size: 1.05rem }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums }
+
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line) }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 21; background: var(--paper) }
+header.top .wrap { display: flex; align-items: center; gap: 8px 22px; flex-wrap: wrap; padding-block: 10px }
+header.top .brand { font-family: var(--display); font-weight: 600; font-size: 1.1rem; text-decoration: none; color: var(--ink) }
+header.top nav { display: flex; gap: 4px 16px; flex-wrap: wrap }
+header.top nav a { text-decoration: none; color: var(--ink-2); font-size: .92rem; padding: 2px 0; border-bottom: 2px solid transparent }
+header.top nav a[aria-current="true"] { color: var(--ink); border-color: var(--accent) }
+
+section.room { padding-block: 56px 24px; display: grid; gap: 22px }
+.hero { padding-block: 44px 12px; display: grid; gap: 16px }
+.wallbox { background: var(--wall); border: 1px solid var(--line); border-radius: 14px; padding: 14px 10px 6px; overflow-x: auto }
+.wallbox svg { display: block; min-width: 720px; width: 100%; height: auto }
+.wallnote { font-size: .84rem; color: var(--ink-3) }
+.seedbtn { cursor: pointer }
+.seedbtn:hover .seed, .seedbtn:focus .seed { stroke: var(--ink); stroke-width: 2 }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 52px); z-index: 10 }
+.chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 3px 11px; font-size: .82rem; cursor: pointer; color: var(--ink-2) }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--card) }
+.filters input[type=search], .filters select { border: 1px solid var(--line); background: var(--paper); border-radius: 8px; padding: 5px 9px; min-width: 0 }
+.filters .count { margin-left: auto; font-size: .85rem; color: var(--ink-3) }
+
+.era { display: grid; gap: 14px; padding-top: 18px }
+.erahead { display: grid; gap: 4px; border-left: 4px solid var(--era); padding-left: 12px }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 268px), 1fr)); gap: 14px }
+.placard { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; grid-template-rows: auto auto 1fr auto; gap: 8px; cursor: pointer; text-align: left; position: relative; transition: transform .15s, box-shadow .15s }
+.placard:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgb(0 0 0 / .08) }
+.placard .top { display: flex; align-items: center; gap: 10px }
+.placard .nm { font-family: var(--display); font-size: 1.25rem; font-weight: 600; line-height: 1.1 }
+.placard .meta { font-family: var(--mono); font-size: .74rem; color: var(--ink-3) }
+.placard p { margin: 0; font-size: .9rem; color: var(--ink-2) }
+.tags { display: flex; flex-wrap: wrap; gap: 4px }
+.tag { font-size: .7rem; border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; color: var(--ink-2); background: var(--paper) }
+.placard .first { position: absolute; top: 10px; right: 10px; font-family: var(--mono); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; color: var(--brass); border: 1px solid currentColor; border-radius: 3px; padding: 0 5px }
+
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: grid; gap: 12px; min-width: 0 }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 18px }
+.panel svg { width: 100%; height: auto; display: block }
+.panel .note { font-size: .84rem; color: var(--ink-3) }
+.axis text, .lab { font-family: var(--mono); font-size: 10px; fill: var(--ink-3) }
+.gridl { stroke: var(--line); stroke-width: 1 }
+.dot { stroke: var(--card); stroke-width: 1.5 }
+.dot:hover { stroke: var(--ink) }
+
+.story { display: grid; gap: 34px; max-width: 760px }
+.chapter { display: grid; gap: 10px }
+.chapter p { margin: 0; font-size: 1.02rem; line-height: 1.65 }
+.chapter .lede { font-style: italic }
+.chapter .mini { display: flex; flex-wrap: wrap; gap: 6px }
+.chapter .mini button { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 2px 10px; font-size: .82rem; cursor: pointer }
+
+#exhibit { position: fixed; inset: 0; z-index: 50; background: rgb(10 14 10 / .55); display: grid; place-items: start center; overflow-y: auto; padding: calc(env(safe-area-inset-top, 0px) + 18px) max(12px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 18px) max(12px, env(safe-area-inset-left, 0px)) }
+.ex { background: var(--card); border-radius: 16px; max-width: 1000px; width: 100%; padding: 22px; display: grid; gap: 18px; border: 1px solid var(--line) }
+.exhead { display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap }
+.exhead .t { flex: 1; min-width: 220px; display: grid; gap: 4px }
+.exhead h2 { font-size: clamp(1.8rem, 4vw, 2.6rem) }
+.exnav { display: flex; gap: 6px }
+.exnav button { border: 1px solid var(--line); background: var(--paper); border-radius: 8px; padding: 5px 11px; cursor: pointer }
+.excols { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 22px }
+@media (max-width: 760px) { .excols { grid-template-columns: minmax(0, 1fr) } }
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 5px 12px; font-size: .88rem; margin: 0 }
+.facts dt { color: var(--ink-3) }
+.facts dd { margin: 0; overflow-wrap: anywhere }
+.ex .headline { font-family: var(--display); font-size: 1.35rem; line-height: 1.3; margin: 0 }
+.ex ul { margin: 0; padding-left: 18px; display: grid; gap: 4px }
+.ex .blk { display: grid; gap: 6px }
+.bar { height: 10px; border-radius: 0 5px 5px 0; background: var(--line); overflow: hidden }
+.bar i { display: block; height: 100%; background: var(--brass) }
+.cite { font-size: .86rem; color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 10px }
+.empty { color: var(--ink-3) }
+footer { padding-block: 40px; color: var(--ink-3); font-size: .85rem; border-top: 1px solid var(--line); margin-top: 40px }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#gallery">Raleigh Soybean Releases</a>
+  <nav aria-label="Sections">
+    <a href="#gallery" data-nav="gallery">Gallery</a>
+    <a href="#lineage" data-nav="lineage">Lineage</a>
+    <a href="#trends" data-nav="trends">Trends</a>
+    <a href="#story" data-nav="story">Story</a>
+    <a href="#about" data-nav="about">About the data</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="label">USDA-ARS Soybean Nitrogen Fixation unit, Raleigh, North Carolina</span>
+    <h1>Eighty years of soybean releases</h1>
+    <p class="lede" id="herolede">Every cultivar and germplasm line the unit released, from the registration articles and public USDA records.</p>
+    <div class="wallbox" aria-label="All releases on a timeline; each seed is drawn in the release's own seed-coat and hilum colours"><svg id="wall" role="img"></svg></div>
+    <p class="wallnote">Each seed is one release, drawn in its recorded seed-coat and hilum colours. Select a seed to open its exhibit.</p>
+  </div>
+
+  <section class="room" id="gallery" aria-labelledby="gal-h">
+    <div style="display:grid;gap:6px"><span class="label">The gallery</span><h2 id="gal-h">Four rooms, one programme</h2></div>
+    <div class="filters" role="group" aria-label="Filter releases">
+      <span class="label" style="margin-right:2px">Bred for</span><span id="goalchips" style="display:contents"></span>
+      <select id="ftype" aria-label="Release type"><option value="">All types</option><option value="cultivar">Cultivars</option><option value="germplasm">Germplasm</option></select>
+      <input type="search" id="fq" placeholder="Search names" aria-label="Search releases">
+      <span class="count" id="fcount"></span>
+    </div>
+    <div id="rooms"></div>
+  </section>
+
+  <section class="room" id="lineage" aria-labelledby="lin-h">
+    <div style="display:grid;gap:6px"><span class="label">The lineage hall</span><h2 id="lin-h">Releases that bred releases</h2>
+      <p class="lede">Arcs join a release to later releases that descend from it, as described in the registration articles. Many links pass through unreleased breeding lines.</p></div>
+    <div class="panel"><svg id="lineagesvg" role="img" aria-label="Descent among the unit's releases"></svg><p class="note" id="linnote"></p></div>
+  </section>
+
+  <section class="room" id="trends" aria-labelledby="tr-h">
+    <div style="display:grid;gap:6px"><span class="label">The trends gallery</span><h2 id="tr-h">What the programme bred for, and how it changed</h2></div>
+    <div class="charts" id="charts"></div>
+  </section>
+
+  <section class="room" id="story" aria-labelledby="st-h">
+    <div style="display:grid;gap:6px"><span class="label">The story</span><h2 id="st-h">Eight threads through the releases</h2></div>
+    <div class="story" id="chapters"></div>
+  </section>
+
+  <section class="room" id="about" aria-labelledby="ab-h">
+    <div style="display:grid;gap:6px"><span class="label">About the data</span><h2 id="ab-h">Sources and caveats</h2></div>
+    <div class="story" style="gap:14px">
+      <p>Exhibit text, trial results and pedigrees are paraphrased from each release's registration article in <i>Crop Science</i>, the <i>Journal of Plant Registrations</i> or <i>Agronomy Journal</i>; follow the article link on each exhibit for the full description. Where the article was not available, the exhibit keeps to what public records support and says so.</p>
+      <p>Seed, flower and pubescence colours, maturity group, and seed protein, oil and weight come from USDA GRIN-Global evaluation records where they exist. GRIN values are means across evaluation studies run in different years and places, so they compare releases only roughly, and yields from those studies are not compared here at all.</p>
+      <p>Releases genotyped in the SoySNP50K panel link to the <a href="https://jhgille2.github.io/soybase_grin_pedigree_explorer/" target="_blank" rel="noopener">SoySNP50K Pedigree Explorer</a>, which checks their recorded parents against marker data.</p>
+      <p>Exotic share is the fraction of a release's pedigree from introductions outside the historical North American base, as stated in its article.</p>
+    </div>
+  </section>
+  <footer id="foot">Built from public USDA records and the unit's registration articles.</footer>
+</main>
+
+<div id="exhibit" hidden role="dialog" aria-modal="true" aria-labelledby="exname"></div>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const D = { rel: [], byId: new Map(), goals: {}, eras: [], lineage: [], story: [] };
+const ERA_VAR = { foundations: "--e1", quality: "--e2", diversity: "--e3", exotic: "--e4" };
+const ERA_SHORT = { foundations: "1946-79", quality: "1980-99", diversity: "2000-09", exotic: "2010-" };
+const F = { goals: new Set(), type: "", q: "" };
+
+// ---------------------------------------------------------------- specimen (seed, hilum, flower, pubescence)
+const COAT = { yellow: "#e8cf7c", green: "#a9c171", brown: "#8a5a2b", black: "#2b2622", "yellow green": "#cdd27c", buff: "#d9bd84" };
+const HIL = { black: "#1e1a17", "imperfect black": "#4d4239", brown: "#7a4a22", buff: "#c7a265", yellow: "#d6bd72", gray: "#8b8f8a", grey: "#8b8f8a", clear: null, colorless: null };
+function descr(r) {
+  const c = (r.traits && r.traits.cat) || {}, d = r.described || {};
+  const fp = (d.flower_pubescence || "").toUpperCase().replace(/[^PWGT]/g, "");
+  const flower = (c["Flower color"] || (fp[0] === "P" ? "Purple" : fp[0] === "W" ? "White" : "")).toLowerCase();
+  const pub = (c["Pubescence color"] || (fp[1] === "T" ? "Tawny" : fp[1] === "G" ? "Gray" : "")).toLowerCase();
+  let hil = (c["Hilum color"] || d.hilum || "").toLowerCase().replace(/^imp\.?\s*/, "imperfect ").trim();
+  if (/black.*brown|brown.*black/.test(hil)) hil = "imperfect black";
+  const coat = (c["Seed coat color"] || d.seed_coat || "yellow").toLowerCase();
+  return { flower, pub, hil, coat };
+}
+function seedSVG(r, cx, cy, s, cls = "seed") {
+  const d = descr(r);
+  const coat = COAT[d.coat] || COAT[Object.keys(COAT).find(k => d.coat.includes(k))] || COAT.yellow;
+  const hk = Object.keys(HIL).find(k => d.hil === k) ?? Object.keys(HIL).find(k => d.hil.includes(k));
+  const hil = hk ? HIL[hk] : "#6b5a46";
+  return `<ellipse class="${cls}" cx="${cx}" cy="${cy}" rx="${s}" ry="${s * 0.8}" fill="${coat}" stroke="rgb(0 0 0 / .25)" stroke-width="1"/>` +
+    (hil ? `<ellipse cx="${cx - s * 0.05}" cy="${cy}" rx="${s * 0.32}" ry="${s * 0.11}" fill="${hil}"/>` : `<ellipse cx="${cx - s * 0.05}" cy="${cy}" rx="${s * 0.32}" ry="${s * 0.11}" fill="none" stroke="rgb(0 0 0 / .25)"/>`) +
+    `<ellipse cx="${cx - s * 0.35}" cy="${cy - s * 0.35}" rx="${s * 0.25}" ry="${s * 0.13}" fill="#fff" opacity=".35" transform="rotate(-25 ${cx - s * 0.35} ${cy - s * 0.35})"/>`;
+}
+function specimen(r, w = 120) {
+  const d = descr(r), fl = d.flower.includes("purple") ? "#7d4fa8" : d.flower.includes("white") ? "#f6f4ef" : null;
+  const pu = d.pub.includes("tawny") ? "#a0672c" : d.pub.includes("gray") || d.pub.includes("grey") ? "#a4a9a2" : null;
+  let s = `<svg viewBox="0 0 120 84" width="${w}" role="img" aria-label="Specimen: ${esc([d.coat && d.coat + " seed", d.hil && d.hil + " hilum", d.flower && d.flower + " flower", d.pub && d.pub + " pubescence"].filter(Boolean).join(", ") || "colours not recorded")}">`;
+  s += seedSVG(r, 46, 46, 30);
+  if (fl) { for (let k = 0; k < 5; k++) { const a = k * 72 * Math.PI / 180; s += `<ellipse cx="${98 + 7 * Math.cos(a)}" cy="${20 + 7 * Math.sin(a)}" rx="6" ry="4" fill="${fl}" stroke="rgb(0 0 0 / .25)" transform="rotate(${k * 72} ${98 + 7 * Math.cos(a)} ${20 + 7 * Math.sin(a)})"/>`; } s += `<circle cx="98" cy="20" r="3" fill="#e0b24a"/>`; }
+  if (pu) for (let k = 0; k < 9; k++) s += `<line x1="${86 + k * 3}" y1="${70}" x2="${84 + k * 3}" y2="${60}" stroke="${pu}" stroke-width="1.6" stroke-linecap="round"/>`;
+  return s + `</svg>`;
+}
+
+// ---------------------------------------------------------------- data
+async function boot() {
+  const [d, st] = await Promise.all([fetch("data/releases.json").then(r => r.json()), fetch("data/story.json").then(r => r.json())]);
+  D.rel = d.releases; D.goals = d.goals; D.eras = d.eras; D.lineage = d.lineage; D.story = st;
+  for (const r of D.rel) D.byId.set(r.id, r);
+  const yrs = D.rel.map(r => r.year).filter(Boolean);
+  $("#herolede").textContent = `${D.rel.length} cultivar and germplasm releases from ${Math.min(...yrs)} to ${Math.max(...yrs)}, told from their registration articles and public USDA records.`;
+  $("#goalchips").innerHTML = Object.entries(D.goals).map(([k, v]) => `<button type="button" class="chip" data-goal="${k}" aria-pressed="false">${esc(v)}</button>`).join("");
+  $("#goalchips").querySelectorAll(".chip").forEach(b => b.onclick = () => { const g = b.dataset.goal; F.goals.has(g) ? F.goals.delete(g) : F.goals.add(g); b.setAttribute("aria-pressed", F.goals.has(g)); rooms(); });
+  $("#ftype").onchange = e => { F.type = e.target.value; rooms(); };
+  $("#fq").oninput = e => { F.q = e.target.value.trim().toLowerCase(); rooms(); };
+  wall(); rooms(); lineage(); charts(); story(); route();
+}
+
+// ---------------------------------------------------------------- entrance wall: seeds on a timeline
+function wall() {
+  const W = 1100, H = 268, x0 = 40, x1 = W - 20, y0 = 30, base = 200, Y0 = 1942, Y1 = 2026;
+  const X = y => x0 + (x1 - x0) * (y - Y0) / (Y1 - Y0);
+  let s = "";
+  for (const e of D.eras) { const a = Math.max(e.years[0], Y0), b = Math.min(e.years[1] + 1, Y1);
+    const k = D.eras.indexOf(e); s += `<rect x="${X(a)}" y="${base + 6}" width="${X(b) - X(a) - 2}" height="6" rx="3" fill="var(${ERA_VAR[e.id]})"/><text class="lab" x="${X(a) + 2}" y="${base + 26 + (k % 2) * 13}">${esc(e.title)}</text>`; }
+  for (let y = 1950; y <= 2020; y += 10) s += `<line class="gridl" x1="${X(y)}" x2="${X(y)}" y1="${y0}" y2="${base}"/><text class="lab" x="${X(y)}" y="${y0 - 10}" text-anchor="middle">${y}</text>`;
+  const stack = new Map(), dated = D.rel.filter(r => r.year);
+  for (const r of dated) { const k = Math.round((r.year - Y0) / 2.2); const n = stack.get(k) || 0; stack.set(k, n + 1);
+    const cx = X(r.year), cy = base - 16 - n * 30;
+    s += `<g class="seedbtn" tabindex="0" role="button" data-open="${r.id}" aria-label="${esc(r.name)}, ${r.year}"><title>${esc(r.name)} (${r.year}): ${esc(r.headline)}</title>${seedSVG(r, cx, cy, 12)}</g>`; }
+  const und = D.rel.filter(r => !r.year);
+  if (und.length) s += `<text class="lab" x="${x0}" y="${H - 4}">Undated in the records: ${esc(und.map(r => r.name).join(", "))}</text>`;
+  const svg = $("#wall"); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.innerHTML = s;
+  svg.querySelectorAll("[data-open]").forEach(g => { g.onclick = () => openEx(g.dataset.open); g.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openEx(g.dataset.open); } }; });
+}
+
+// ---------------------------------------------------------------- gallery rooms
+function pass(r) {
+  if (F.type && (F.type === "cultivar" ? r.type !== "cultivar" : r.type === "cultivar")) return false;
+  if (F.goals.size && !r.tags.some(t => F.goals.has(t))) return false;
+  if (F.q && !(r.name.toLowerCase().includes(F.q) || (r.accessions || []).some(a => a.accid.toLowerCase().includes(F.q)))) return false;
+  return true;
+}
+function rooms() {
+  const shown = D.rel.filter(pass);
+  $("#fcount").textContent = `${shown.length} of ${D.rel.length} releases`;
+  let h = "";
+  for (const e of D.eras.concat([{ id: "", title: "Undated", blurb: "Releases without a date in the available records.", years: [0, 0] }])) {
+    const rs = shown.filter(r => (r.era || "") === e.id);
+    if (!rs.length) continue;
+    const yr = e.id ? `${e.years[0] < 1946 ? 1946 : e.years[0]}-${e.years[1] > 2025 ? "present" : e.years[1]}` : "";
+    h += `<div class="era" style="--era:var(${ERA_VAR[e.id] || "--ink-3"})"><div class="erahead"><span class="label">${yr}</span><h3>${esc(e.title)}</h3><p class="lede" style="font-size:.95rem">${esc(e.blurb)}</p></div><div class="grid">` +
+      rs.map(card).join("") + `</div></div>`;
+  }
+  $("#rooms").innerHTML = h || `<p class="empty">No releases match these filters.</p>`;
+  $("#rooms").querySelectorAll("[data-open]").forEach(b => b.onclick = () => openEx(b.dataset.open));
+}
+function card(r) {
+  return `<button type="button" class="placard" data-open="${r.id}">${r.firsts && r.firsts.length ? `<span class="first">A first</span>` : ""}
+    <div class="top">${specimen(r, 64)}<div><div class="nm">${esc(r.name)}</div><div class="meta">${r.year || "undated"} · ${esc(r.type)}${r.mg ? " · MG " + esc(r.mg) : ""}</div></div></div>
+    <p>${esc(r.headline)}</p><div class="tags">${r.tags.map(t => `<span class="tag">${esc(D.goals[t])}</span>`).join("")}</div></button>`;
+}
+
+// ---------------------------------------------------------------- exhibit
+function relLinks(id) {
+  const up = D.lineage.filter(l => l.child === id), down = D.lineage.filter(l => l.parent === id);
+  const f = (l, k) => `<li><a href="#r-${l[k]}">${esc(D.byId.get(l[k]).name)}</a>${l.via ? ` <span class="empty">(via ${esc(l.via)})</span>` : ""}</li>`;
+  return (up.length ? `<div class="blk"><span class="label">Descends from unit releases</span><ul>${up.map(l => f(l, "parent")).join("")}</ul></div>` : "") +
+         (down.length ? `<div class="blk"><span class="label">Parent of later releases</span><ul>${down.map(l => f(l, "child")).join("")}</ul></div>` : "");
+}
+function openEx(id, push = true) {
+  const r = D.byId.get(id); if (!r) return;
+  if (push && location.hash !== "#r-" + id) { try { history.pushState(null, "", "#r-" + id); } catch (e) {} }
+  const i = D.rel.indexOf(r), prev = D.rel[i - 1], next = D.rel[i + 1];
+  const t = r.traits || {}, cat = t.cat || {}, num = t.num || {};
+  const c = r.citation;
+  const cite = c ? `${esc(c.authors)}${c.year ? " (" + c.year + ")" : ""}. ${esc(c.title)}. ${esc(c.journal)}${c.volume ? " " + esc(c.volume) : ""}${c.pages ? ": " + esc(c.pages) : ""}.` : "";
+  const curl = c && c.doi ? "https://doi.org/" + encodeURI(c.doi) : c ? "https://scholar.google.com/scholar?q=" + encodeURIComponent(c.title) : "";
+  const acc = r.accessions || [];
+  const ex = $("#exhibit");
+  ex.innerHTML = `<article class="ex">
+    <div class="exhead">${specimen(r, 140)}<div class="t"><span class="label">${r.year || "undated"} · ${esc(r.type)}${r.reg ? " · " + esc(r.reg) : ""}</span><h2 id="exname">${esc(r.name)}</h2><p class="headline">${esc(r.headline)}</p></div>
+      <div class="exnav">${prev ? `<button type="button" data-go="${prev.id}" aria-label="Previous release: ${esc(prev.name)}">←</button>` : ""}${next ? `<button type="button" data-go="${next.id}" aria-label="Next release: ${esc(next.name)}">→</button>` : ""}<button type="button" id="exclose" aria-label="Close exhibit">Close</button></div></div>
+    <div class="excols">
+      <div style="display:grid;gap:14px;align-content:start">
+        <dl class="facts">
+          <dt>Released</dt><dd>${r.year || "not recorded"}${r.year_published && r.year_published !== r.year ? ` (registered ${r.year_published})` : ""}</dd>
+          <dt>Type</dt><dd>${esc(r.type)}</dd>
+          ${r.mg ? `<dt>Maturity group</dt><dd>${esc(r.mg)}</dd>` : ""}
+          ${Object.entries(cat).filter(([k]) => k !== "Maturity group").map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}
+          ${Object.entries(num).filter(([k]) => ["Protein", "Oil", "Seed weight", "Oleic", "Linolenic", "Palmitic"].includes(k)).map(([k, [m, n, u]]) => `<dt>${esc(k)}</dt><dd class="num">${m} <span class="empty">${esc(u)}${n > 1 ? `, ${n} evaluations` : ""}</span></dd>`).join("")}
+          ${t.resistant && t.resistant.length ? `<dt>GRIN: resistant to</dt><dd>${esc(t.resistant.slice(0, 8).join("; "))}</dd>` : ""}
+        </dl>
+        ${r.exotic_pct ? `<div class="blk"><span class="label">Exotic share of pedigree</span><div class="bar" role="img" aria-label="${r.exotic_pct}%"><i style="width:${r.exotic_pct}%"></i></div><span class="num" style="font-size:.85rem">${r.exotic_pct}%: ${esc(r.exotic)}</span></div>` : ""}
+        ${acc.length ? `<div class="blk"><span class="label">Public records</span><ul>${acc.slice(0, 6).map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">GRIN ${esc(a.accid)}</a>${a.name && acc.length > 1 ? " " + esc(a.name) : ""}${a.explorer ? ` · <a href="${esc(a.explorer)}" target="_blank" rel="noopener">pedigree and markers</a>` : ""}</li>`).join("")}${acc.length > 6 ? `<li class="empty">and ${acc.length - 6} more accessions</li>` : ""}</ul></div>` : `<p class="empty" style="font-size:.85rem">No GRIN-Global record found.</p>`}
+        ${relLinks(r.id)}
+      </div>
+      <div style="display:grid;gap:16px;align-content:start">
+        <p style="margin:0;font-size:1.02rem;line-height:1.65">${esc(r.story)}</p>
+        ${r.firsts && r.firsts.length ? `<div class="blk"><span class="label" style="color:var(--brass)">Firsts</span><ul>${r.firsts.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+        ${r.results && r.results.length ? `<div class="blk"><span class="label">From the release trials</span><ul>${r.results.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+        ${acc[0] && acc[0].pedigree ? `<div class="blk"><span class="label">Pedigree (GRIN-Global)</span><p style="margin:0;font-family:var(--mono);font-size:.8rem;color:var(--ink-2)">${esc(acc[0].pedigree.slice(0, 600))}${acc[0].pedigree.length > 600 ? "…" : ""}</p></div>` : ""}
+        <div class="blk"><span class="label">Bred for</span><div class="tags">${r.tags.map(x => `<span class="tag">${esc(D.goals[x])}</span>`).join("")}</div></div>
+        ${c ? `<p class="cite">Registration article: ${cite} <a href="${curl}" target="_blank" rel="noopener">${c.doi ? "Read the article ↗" : "Search for the article ↗"}</a>${r.doc === "none" ? "<br><span class='empty'>This exhibit is brief because the article was not available when it was written.</span>" : ""}</p>` : ""}
+      </div>
+    </div></article>`;
+  ex.hidden = false; document.body.style.overflow = "hidden";
+  ex.querySelectorAll("[data-go]").forEach(b => b.onclick = () => openEx(b.dataset.go));
+  $("#exclose").onclick = closeEx; $("#exclose").focus();
+}
+function closeEx() { $("#exhibit").hidden = true; document.body.style.overflow = ""; if (location.hash.startsWith("#r-")) { try { history.pushState(null, "", "#gallery"); } catch (e) {} } }
+$("#exhibit").addEventListener("click", e => { if (e.target.id === "exhibit") closeEx(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("#exhibit").hidden) closeEx(); });
+
+// ---------------------------------------------------------------- lineage hall: arcs over the timeline
+function lineage() {
+  const used = new Set(D.lineage.flatMap(l => [l.parent, l.child]));
+  const nodes = D.rel.filter(r => used.has(r.id) && r.year);
+  const step = 30, x0 = 30, W = x0 * 2 + step * (nodes.length - 1), base = 250, H = base + 120;
+  const xi = new Map(nodes.map((r, i) => [r.id, x0 + i * step]));
+  let s = "";
+  let lastDec = 0, lastX = -99;
+  nodes.forEach(r => { const d = Math.floor(r.year / 10) * 10; if (d !== lastDec) { lastDec = d; const x = xi.get(r.id) - step / 2;
+    s += `<line class="gridl" x1="${x}" x2="${x}" y1="20" y2="${base + 6}"/>` + (x - lastX > 44 ? `<text class="lab" x="${x + 4}" y="28">${d}s</text>` : "");
+    if (x - lastX > 44) lastX = x; } });
+  for (const l of D.lineage) {
+    if (!xi.has(l.parent) || !xi.has(l.child)) continue;
+    const a = xi.get(l.parent), b = xi.get(l.child), h = Math.min(base - 40, 12 + Math.abs(b - a) * 0.42);
+    s += `<path d="M${a} ${base} C ${a} ${base - h}, ${b} ${base - h}, ${b} ${base}" fill="none" stroke="var(${ERA_VAR[D.byId.get(l.child).era] || "--ink-3"})" stroke-opacity=".7" stroke-width="1.6"><title>${esc(D.byId.get(l.parent).name)} \u2192 ${esc(D.byId.get(l.child).name)}${l.via ? " (via " + esc(l.via) + ")" : ""}</title></path>`;
+  }
+  for (const r of nodes) { const x = xi.get(r.id);
+    s += `<g class="seedbtn" tabindex="0" role="button" data-open="${r.id}" aria-label="${esc(r.name)}, ${r.year}"><title>${esc(r.name)} (${r.year})</title>${seedSVG(r, x, base, 8)}<text class="lab" transform="translate(${x + 3} ${base + 14}) rotate(50)" style="fill:var(--ink-2)">${esc(r.name.replace(/^USDA-/, "").replace("Max \u00d7 Soja Core Set-1", "MxS Core Set-1").replace(" and ", "/"))}</text></g>`; }
+  const svg = $("#lineagesvg"); svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.minWidth = "760px"; svg.innerHTML = s;
+  svg.parentElement.style.overflowX = "auto";
+  svg.querySelectorAll("[data-open]").forEach(g => { g.onclick = () => openEx(g.dataset.open); g.onkeydown = e => { if (e.key === "Enter") openEx(g.dataset.open); }; });
+  $("#linnote").textContent = `${D.lineage.length} links among ${nodes.length} releases, placed in order of release. Arc colour follows the era of the later release; hover an arc for the breeding lines in between.`;
+}
+
+// ---------------------------------------------------------------- trends gallery
+function mgNum(m) {
+  if (!m) return null; const mm = String(m).match(/^(VIII|VII|VI|V|IV|III)/); if (!mm) return null;
+  const v = { III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8 }[mm[1]]; return v + (/early/.test(m) ? -0.25 : /late/.test(m) ? 0.25 : 0);
+}
+function frame(W, H, m, xs, ys, xl, yl, xTicks, yTicks, yFmt = v => v) {
+  const X = v => m.l + (W - m.l - m.r) * (v - xs[0]) / (xs[1] - xs[0]), Y = v => H - m.b - (H - m.t - m.b) * (v - ys[0]) / (ys[1] - ys[0]);
+  let s = "";
+  for (const t of yTicks) s += `<line class="gridl" x1="${m.l}" x2="${W - m.r}" y1="${Y(t)}" y2="${Y(t)}"/><text class="lab" x="${m.l - 6}" y="${Y(t) + 3}" text-anchor="end">${yFmt(t)}</text>`;
+  for (const t of xTicks) s += `<text class="lab" x="${X(t)}" y="${H - m.b + 14}" text-anchor="middle">${t}</text>`;
+  s += `<text class="lab" x="${(m.l + W - m.r) / 2}" y="${H - 4}" text-anchor="middle">${esc(xl)}</text><text class="lab" x="12" y="${m.t - 6}">${esc(yl)}</text>`;
+  return { X, Y, s };
+}
+function dots(pts, X, Y, colorOf, r = 5.5) {
+  return pts.map(p => `<circle class="dot" data-open="${p.r.id}" cx="${X(p.x)}" cy="${Y(p.y)}" r="${r}" fill="var(${colorOf(p.r)})" style="cursor:pointer"><title>${esc(p.r.name)} (${p.r.year}): ${esc(p.t)}</title></circle>`).join("");
+}
+function eraLegend() { return `<div class="tags">${D.eras.map(e => `<span class="tag" style="border-color:var(${ERA_VAR[e.id]})"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(${ERA_VAR[e.id]});margin-right:5px"></span>${esc(e.title)}</span>`).join("")}</div>`; }
+function charts() {
+  const ec = r => ERA_VAR[r.era] || "--ink-3", out = [];
+  // 1. goals by era (heat map)
+  { const goals = Object.keys(D.goals), W = 600, rowH = 26, top = 34, left = 270, cw = (W - left - 10) / D.eras.length, H = top + goals.length * rowH + 8;
+    const cnt = (g, e) => D.rel.filter(r => r.era === e && r.tags.includes(g)).length, max = Math.max(...goals.flatMap(g => D.eras.map(e => cnt(g, e.id))));
+    const mix = t => `color-mix(in srgb, var(--heat1) ${Math.round(12 + 88 * t)}%, var(--heat0))`;
+    let s = D.eras.map((e, j) => `<text class="lab" x="${left + j * cw + cw / 2}" y="${top - 10}" text-anchor="middle">${esc(ERA_SHORT[e.id])}</text>`).join("");
+    goals.forEach((g, i) => { s += `<text class="lab" x="${left - 8}" y="${top + i * rowH + rowH / 2 + 3}" text-anchor="end" style="fill:var(--ink-2)">${esc(D.goals[g])}</text>`;
+      D.eras.forEach((e, j) => { const n = cnt(g, e.id); s += `<rect x="${left + j * cw + 1}" y="${top + i * rowH + 1}" width="${cw - 2}" height="${rowH - 2}" rx="3" fill="${n ? mix(n / max) : "var(--paper)"}"><title>${esc(D.goals[g])}, ${esc(e.title)}: ${n} release${n === 1 ? "" : "s"}</title></rect>` + (n ? `<text x="${left + j * cw + cw / 2}" y="${top + i * rowH + rowH / 2 + 4}" text-anchor="middle" class="num" style="font-size:11px;fill:${n / max > 0.55 ? "var(--card)" : "var(--ink)"}">${n}</text>` : ""); }); });
+    out.push(panel("Breeding goals, room by room", `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Number of releases bred for each goal in each era">${s}</svg>`,
+      "Counts of releases tagged with each goal (a release can have several). Yield runs through every era; seed composition peaks in the 1980s-90s; exotic germplasm and stress tolerance dominate after 2010.")); }
+  // 2. exotic share over time
+  { const W = 560, H = 270, m = { l: 44, r: 14, t: 26, b: 34 }, pts = D.rel.filter(r => r.year && r.exotic_pct).map(r => ({ r, x: r.year, y: r.exotic_pct, t: `${r.exotic_pct}% exotic: ${r.exotic}` }));
+    const f = frame(W, H, m, [1945, 2026], [0, 70], "Year released", "Exotic share of pedigree (%)", [1950, 1970, 1990, 2010], [0, 20, 40, 60]);
+    const zero = D.rel.filter(r => r.year && !r.exotic_pct).map(r => `<line x1="${f.X(r.year)}" x2="${f.X(r.year)}" y1="${f.Y(0) - 4}" y2="${f.Y(0) + 4}" stroke="var(--ink-3)" stroke-width="1.5"><title>${esc(r.name)} (${r.year}): no exotic share recorded</title></line>`).join("");
+    out.push(panel("Widening the genetic base", `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Exotic share of pedigree by release year">${f.s}${zero}${dots(pts, f.X, f.Y, ec)}</svg>`,
+      "Dots: releases whose articles state an exotic share. Ticks on the baseline: releases with none recorded. Before N7001 (2000), none of the releases records an exotic share; afterwards shares of 25-62.5% become routine.")); }
+  // 3. maturity group over time
+  { const W = 560, H = 260, m = { l: 50, r: 14, t: 26, b: 34 }, pts = D.rel.filter(r => r.year && mgNum(r.mg)).map(r => ({ r, x: r.year, y: mgNum(r.mg), t: "MG " + r.mg }));
+    const f = frame(W, H, m, [1945, 2026], [2.5, 8.5], "Year released", "Maturity group", [1950, 1970, 1990, 2010], [3, 4, 5, 6, 7, 8], v => ["", "", "", "III", "IV", "V", "VI", "VII", "VIII"][v]);
+    out.push(panel("Maturity: built for the Southeast", `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Maturity group of each release by year">${f.s}${dots(pts, f.X, f.Y, ec)}</svg>${eraLegend()}`,
+      "Almost every release is Group V-VIII, matched to the long seasons of the southeastern U.S. The Group III-IV points are fatty-acid germplasm developed with Purdue.")); }
+  // 4. seed size (GRIN)
+  { const W = 560, H = 270, m = { l: 44, r: 14, t: 26, b: 34 }, pts = D.rel.filter(r => r.year && r.traits && r.traits.num["Seed weight"]).map(r => ({ r, x: r.year, y: r.traits.num["Seed weight"][0], t: r.traits.num["Seed weight"][0] + " g per 100 seeds" }));
+    const f = frame(W, H, m, [1945, 2026], [4, 20], "Year released", "Seed weight (g per 100 seeds, GRIN evaluations)", [1950, 1970, 1990, 2010], [5, 10, 15, 20]);
+    const labs = pts.filter(p => p.y < 8 || p.y > 15.5).map(p => `<text class="lab" x="${f.X(p.x) + 8}" y="${f.Y(p.y) + 3}" style="fill:var(--ink-2)">${esc(p.r.name)}</text>`).join("");
+    out.push(panel("Seed size splits for soyfoods", `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Seed weight of releases by year">${f.s}${dots(pts, f.X, f.Y, ec)}${labs}</svg>`,
+      "From the 1990s, soyfood breeding pulled seed size in both directions: small seed for natto and sprouts, large seed for tofu and edamame. Values are GRIN evaluation means; recent germplasm has no GRIN evaluations yet.")); }
+  // 5. protein vs oil (GRIN)
+  { const W = 560, H = 290, m = { l: 48, r: 14, t: 26, b: 36 }, pts = D.rel.filter(r => r.traits && r.traits.num.Protein && r.traits.num.Oil).map(r => ({ r, x: r.traits.num.Oil[0], y: r.traits.num.Protein[0], t: `protein ${r.traits.num.Protein[0]}%, oil ${r.traits.num.Oil[0]}%` }));
+    const f = frame(W, H, m, [15, 23.5], [38, 49], "Seed oil (% dry weight, GRIN)", "Seed protein (% dry weight, GRIN)", [16, 18, 20, 22], [38, 40, 42, 44, 46, 48]);
+    const labs = pts.filter(p => p.y > 46 || p.x > 22 || p.x < 16.5).map(p => `<text class="lab" x="${f.X(p.x) + 8}" y="${f.Y(p.y) + 3}" style="fill:var(--ink-2)">${esc(p.r.name)}</text>`).join("");
+    out.push(panel("Protein against oil", `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Seed protein against seed oil">${f.s}${dots(pts, f.X, f.Y, ec)}${labs}</svg>${eraLegend()}`,
+      "The usual trade-off: lines selected for protein (Prolina, N87-2122-4) sit high and left, the oil lines (Dare, Ransom) low and right. Only releases with GRIN evaluations are shown.")); }
+  // 6. cultivars vs germplasm by era
+  { const W = 560, H = 230, m = { l: 150, r: 20, t: 20, b: 30 }, rowH = 40, max = Math.max(...D.eras.map(e => D.rel.filter(r => r.era === e.id).length));
+    const X = v => m.l + (W - m.l - m.r) * v / max; let s = "";
+    D.eras.forEach((e, i) => { const rs = D.rel.filter(r => r.era === e.id), cv = rs.filter(r => r.type === "cultivar").length, gp = rs.length - cv, y = m.t + i * rowH;
+      s += `<text class="lab" x="${m.l - 8}" y="${y + 17}" text-anchor="end" style="fill:var(--ink-2)">${esc(e.title)}</text>` +
+        `<rect x="${m.l}" y="${y + 4}" width="${X(cv) - m.l}" height="20" rx="3" fill="var(--accent)"><title>${cv} cultivars</title></rect>` +
+        `<rect x="${X(cv) + 2}" y="${y + 4}" width="${Math.max(0, X(cv + gp) - X(cv) - 2)}" height="20" rx="3" fill="var(--brass)"><title>${gp} germplasm releases</title></rect>` +
+        `<text class="num" x="${X(cv + gp) + 6}" y="${y + 18}" style="font-size:11px;fill:var(--ink-2)">${cv} + ${gp}</text>`; });
+    out.push(panel("From varieties to genes", `<svg viewBox="0 0 ${W} ${m.t + D.eras.length * rowH + 10}" role="img" aria-label="Cultivars and germplasm releases per era">${s}</svg><div class="tags"><span class="tag"><span style="display:inline-block;width:10px;height:10px;background:var(--accent);margin-right:5px;border-radius:2px"></span>Cultivars</span><span class="tag"><span style="display:inline-block;width:10px;height:10px;background:var(--brass);margin-right:5px;border-radius:2px"></span>Germplasm lines and sets</span></div>`,
+      "Recent releases are mostly germplasm: genes packaged for other breeders, especially exotic and wild alleles, rather than varieties for farmers.")); }
+  $("#charts").innerHTML = out.join("");
+  $("#charts").querySelectorAll("[data-open]").forEach(c => c.onclick = () => openEx(c.dataset.open));
+}
+function panel(title, svg, note) { return `<div class="panel"><h3>${esc(title)}</h3>${svg}<p class="note">${esc(note)}</p></div>`; }
+
+// ---------------------------------------------------------------- story
+function story() {
+  const md = t => esc(t).replace(/\[([^\]]+)\]\(#r-([a-z0-9-]+)\)/g, (m, a, id) => `<a href="#r-${id}">${a}</a>`);
+  $("#chapters").innerHTML = D.story.map(ch => `<article class="chapter" id="ch-${ch.id}"><h3 style="font-size:1.55rem">${esc(ch.title)}</h3><p class="lede">${esc(ch.lede)}</p>${ch.body.map(p => `<p>${md(p)}</p>`).join("")}${ch.releases.length ? `<div class="mini">${ch.releases.filter(id => D.byId.has(id)).map(id => `<button type="button" data-open="${id}">${esc(D.byId.get(id).name)}</button>`).join("")}</div>` : ""}</article>`).join("");
+  $("#chapters").querySelectorAll("[data-open]").forEach(b => b.onclick = () => openEx(b.dataset.open));
+}
+
+// ---------------------------------------------------------------- routing
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith("r-") && D.byId.has(h.slice(2))) { openEx(h.slice(2), false); return; }
+  if (!$("#exhibit").hidden) { $("#exhibit").hidden = true; document.body.style.overflow = ""; }
+  document.querySelectorAll("[data-nav]").forEach(a => a.setAttribute("aria-current", a.dataset.nav === h ? "true" : "false"));
+}
+window.addEventListener("hashchange", route);
+window.addEventListener("popstate", route);
+boot().catch(e => { $("#rooms").innerHTML = `<p class="empty">Could not load the release data: ${esc(e.message)}</p>`; });
+</script>

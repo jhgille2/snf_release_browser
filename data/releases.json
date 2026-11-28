@@ -1,0 +1,4337 @@
+{
+ "goals": {
+  "yield": "Yield and adaptation",
+  "exotic": "Exotic and wild germplasm",
+  "oil": "Seed oil",
+  "protein": "Seed protein and meal",
+  "fatty": "Fatty-acid profile",
+  "food": "Soyfoods and seed size",
+  "disease": "Disease resistance",
+  "nematode": "Nematode resistance",
+  "stress": "Drought and flood tolerance",
+  "nfix": "Nitrogen fixation",
+  "nutrition": "Feed nutrition",
+  "research": "Research populations and genetic stocks"
+ },
+ "eras": [
+  {
+   "id": "foundations",
+   "title": "Foundations",
+   "years": [
+    1940,
+    1979
+   ],
+   "blurb": "Southern adaptation, seed oil, and the first cyst-nematode resistance borrowed from the Chinese landrace Peking."
+  },
+  {
+   "id": "quality",
+   "title": "Quality and productivity",
+   "years": [
+    1980,
+    1999
+   ],
+   "blurb": "High-yielding Group V-VI cultivars for the Atlantic coast, long-term recurrent selection for protein and oil, and the start of fatty-acid breeding."
+  },
+  {
+   "id": "diversity",
+   "title": "New genes, new markets",
+   "years": [
+    2000,
+    2009
+   ],
+   "blurb": "The Japanese landrace PI 416937 enters the cultivar pool, small- and large-seeded lines for soyfoods, and specialty oils."
+  },
+  {
+   "id": "exotic",
+   "title": "Exotic genomes and stress",
+   "years": [
+    2010,
+    2030
+   ],
+   "blurb": "Japanese, Korean and wild soybean pedigrees, drought and flood tolerance, cyst-nematode race 2, protein meal and low phytate."
+  }
+ ],
+ "lineage": [
+  {
+   "parent": "roanoke",
+   "child": "ransom",
+   "via": "N55-5931"
+  },
+  {
+   "parent": "roanoke",
+   "child": "dare",
+   "via": "D52-810"
+  },
+  {
+   "parent": "jackson",
+   "child": "holladay",
+   "via": "D58-3358 > N77-179"
+  },
+  {
+   "parent": "dare",
+   "child": "holladay",
+   "via": "N70-1549 > N77-179"
+  },
+  {
+   "parent": "dare",
+   "child": "clifford",
+   "via": "N77-179"
+  },
+  {
+   "parent": "ransom",
+   "child": "clifford",
+   "via": "N70-2173 > N77-114"
+  },
+  {
+   "parent": "ransom",
+   "child": "graham",
+   "via": "N70-2173 > N77-114"
+  },
+  {
+   "parent": "ransom",
+   "child": "brim",
+   "via": "N73-1102"
+  },
+  {
+   "parent": "ransom",
+   "child": "prolina",
+   "via": "population NRS4"
+  },
+  {
+   "parent": "pickett",
+   "child": "pickett-71",
+   "via": ""
+  },
+  {
+   "parent": "young",
+   "child": "brim",
+   "via": ""
+  },
+  {
+   "parent": "johnston",
+   "child": "holladay",
+   "via": ""
+  },
+  {
+   "parent": "holladay",
+   "child": "nc-roy",
+   "via": ""
+  },
+  {
+   "parent": "brim",
+   "child": "nc-roy",
+   "via": ""
+  },
+  {
+   "parent": "holladay",
+   "child": "nc-miller",
+   "via": ""
+  },
+  {
+   "parent": "n88-480",
+   "child": "nc-raleigh",
+   "via": ""
+  },
+  {
+   "parent": "johnston",
+   "child": "nc-raleigh",
+   "via": "N85-492"
+  },
+  {
+   "parent": "c1726-c1727",
+   "child": "c1943",
+   "via": ""
+  },
+  {
+   "parent": "n79-2077-12",
+   "child": "c1943",
+   "via": ""
+  },
+  {
+   "parent": "c1726-c1727",
+   "child": "n94-2575",
+   "via": "N90-2013 selection"
+  },
+  {
+   "parent": "n79-2077-12",
+   "child": "n94-2575",
+   "via": "N90-2013"
+  },
+  {
+   "parent": "pearl",
+   "child": "nc114-and-nc115",
+   "via": ""
+  },
+  {
+   "parent": "nc114-and-nc115",
+   "child": "n8101",
+   "via": ""
+  },
+  {
+   "parent": "n7101",
+   "child": "n8101",
+   "via": ""
+  },
+  {
+   "parent": "n7001",
+   "child": "n7002",
+   "via": ""
+  },
+  {
+   "parent": "n7001",
+   "child": "n8001",
+   "via": ""
+  },
+  {
+   "parent": "n7002",
+   "child": "n8002",
+   "via": ""
+  },
+  {
+   "parent": "n7002",
+   "child": "usda-n7005",
+   "via": ""
+  },
+  {
+   "parent": "n6202",
+   "child": "n6002",
+   "via": ""
+  },
+  {
+   "parent": "young",
+   "child": "n6001",
+   "via": ""
+  },
+  {
+   "parent": "young",
+   "child": "n6002",
+   "via": ""
+  },
+  {
+   "parent": "nc-roy",
+   "child": "usda-n6003lp",
+   "via": ""
+  },
+  {
+   "parent": "nc-roy",
+   "child": "usda-n6004",
+   "via": ""
+  },
+  {
+   "parent": "n7103",
+   "child": "usda-mxs-cs1-1-to-usda-mxs-cs1-17",
+   "via": ""
+  }
+ ],
+ "releases": [
+  {
+   "id": "black-raleigh",
+   "name": "Black-Raleigh",
+   "type": "cultivar",
+   "year": null,
+   "year_published": null,
+   "era": null,
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "oil"
+   ],
+   "headline": "An early release, recorded for yield and oil.",
+   "story": "No registration article or GRIN record was found.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "",
+   "accessions": [],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "WT",
+    "hilum": "Black",
+    "seed_coat": ""
+   },
+   "citation": null
+  },
+  {
+   "id": "satelite",
+   "name": "Satelite",
+   "type": "cultivar",
+   "year": null,
+   "year_published": null,
+   "era": null,
+   "mg": null,
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "fatty"
+   ],
+   "headline": "Low palmitic and low linolenic acid combined.",
+   "story": "No registration article or GRIN record was found here.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "",
+   "accessions": [],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "",
+    "hilum": "",
+    "seed_coat": ""
+   },
+   "citation": null
+  },
+  {
+   "id": "roanoke",
+   "name": "Roanoke",
+   "type": "cultivar",
+   "year": 1946,
+   "year_published": 1946,
+   "era": "foundations",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "oil",
+    "yield"
+   ],
+   "headline": "High oil for the South, at the start of the programme.",
+   "story": "Roanoke sits in the pedigrees of Ransom, Dare, Holladay and NC-Raleigh. The registration article was not available here.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "",
+   "accessions": [
+    {
+     "accid": "PI 548485",
+     "name": "Roanoke",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548485",
+     "pedigree": "A rogue in 'Nanking' Nanking was PI 71597 from the University of Nanjing, Nanjing, China, in 1927",
+     "origin": "Collected – Jiangsu Sheng, China",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548485"
+    },
+    {
+     "accid": "PI 548485",
+     "name": "Roanoke",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548485",
+     "pedigree": "A rogue in 'Nanking' Nanking was PI 71597 from the University of Nanjing, Nanjing, China, in 1927",
+     "origin": "Collected – Jiangsu Sheng, China",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548485"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Gray",
+     "Pod color": "Brown",
+     "Hilum color": "Light buff",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Protein": [
+      43.5,
+      4,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.4,
+      4,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      13.2,
+      2,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      108.0,
+      2,
+      "cm"
+     ],
+     "Yield": [
+      2.5,
+      2,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.0,
+      2,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      20.9,
+      4,
+      "% of oil"
+     ],
+     "Linolenic": [
+      8.4,
+      4,
+      "% of oil"
+     ],
+     "Palmitic": [
+      10.9,
+      4,
+      "% of oil"
+     ]
+    },
+    "resistant": [
+     "Northern stem canker",
+     "Frogeye race 11"
+    ],
+    "studies": 12
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "light brown to brown",
+    "seed_coat": "Yellow"
+   },
+   "citation": null
+  },
+  {
+   "id": "jackson",
+   "name": "Jackson",
+   "type": "cultivar",
+   "year": 1953,
+   "year_published": 1953,
+   "era": "foundations",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield"
+   ],
+   "headline": "An early Group VII cultivar and a founder of later southern pedigrees.",
+   "story": "The registration article was not available here; Jackson appears in the pedigrees of Hutton, Holladay and NC-Raleigh.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "Reg. No. 22",
+   "accessions": [
+    {
+     "accid": "PI 548657",
+     "name": "Jackson",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548657",
+     "pedigree": "Volstate(2) x Palmetto",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548657"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Gray",
+     "Pod color": "Brown",
+     "Hilum color": "Buff",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Protein": [
+      41.9,
+      1,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.8,
+      1,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      14.2,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      120.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      2.8,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      20.0,
+      1,
+      "% of oil"
+     ],
+     "Linolenic": [
+      7.4,
+      1,
+      "% of oil"
+     ],
+     "Palmitic": [
+      10.9,
+      1,
+      "% of oil"
+     ]
+    },
+    "resistant": [
+     "Northern stem canker",
+     "Soybean sudden death syndrome",
+     "Soybean aphid resistance"
+    ],
+    "studies": 14
+   },
+   "described": {
+    "flower_pubescence": "",
+    "hilum": "",
+    "seed_coat": ""
+   },
+   "citation": null
+  },
+  {
+   "id": "dare",
+   "name": "Dare",
+   "type": "cultivar",
+   "year": 1965,
+   "year_published": 1965,
+   "era": "foundations",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield"
+   ],
+   "headline": "Out-yielded Hood and Lee in the Southeast.",
+   "story": "D52-810 × Hill, by Charles Brim. Dare is in the pedigrees of Holladay and NC-Raleigh.",
+   "firsts": [],
+   "results": [
+    "37.4 bu/A vs 34.8 for Hood over 19 comparisons, 1962-1964"
+   ],
+   "doc": "article",
+   "reg": "Reg. No. 50",
+   "accessions": [
+    {
+     "accid": "PI 548987",
+     "name": "Dare",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548987",
+     "pedigree": "Hill x D52-810 D52-810 is from N48-1101 N48-1101 is from Roanoke x Ogden",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548987"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "V",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Buff",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Protein": [
+      41.6,
+      2,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      22.1,
+      2,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      10.7,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      62.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      2.7,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      1.5,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      22.4,
+      2,
+      "% of oil"
+     ],
+     "Linolenic": [
+      6.4,
+      2,
+      "% of oil"
+     ],
+     "Palmitic": [
+      10.7,
+      2,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 4
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Dare soybeans",
+    "journal": "CROP SCIENCE",
+    "volume": "6",
+    "pages": "95-&",
+    "year": 1965,
+    "authors": "Brim",
+    "doi": "10.2135/cropsci1966.0011183X000600010039x"
+   }
+  },
+  {
+   "id": "pickett",
+   "name": "Pickett",
+   "type": "cultivar",
+   "year": 1965,
+   "year_published": 1965,
+   "era": "foundations",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "nematode",
+    "exotic"
+   ],
+   "headline": "Cyst-nematode resistance from the Chinese landrace Peking.",
+   "story": "NC55-1, a Lee backcross carrying Peking's resistance, crossed with a white-flowered Lee sister line and Dorman.",
+   "firsts": [
+    "An early cyst-nematode resistant cultivar"
+   ],
+   "results": [],
+   "doc": "article",
+   "reg": "Reg. No. 87",
+   "accessions": [
+    {
+     "accid": "PI 548988",
+     "name": "Pickett",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548988",
+     "pedigree": "(D49-2491(6) x Dorman) x (Lee(4) x Peking)",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548988"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VI",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Imperfect black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Protein": [
+      43.4,
+      1,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.0,
+      1,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      9.1,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      67.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      1.5,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.5,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      20.7,
+      1,
+      "% of oil"
+     ],
+     "Linolenic": [
+      8.9,
+      1,
+      "% of oil"
+     ],
+     "Palmitic": [
+      11.8,
+      1,
+      "% of oil"
+     ]
+    },
+    "resistant": [
+     "Cyst nematode race 1",
+     "Cyst nematode race 3",
+     "Reniform nematode"
+    ],
+    "studies": 6
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Imp. Black",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of pickett soybeans",
+    "journal": "CROP SCIENCE",
+    "volume": "6",
+    "pages": "305-&",
+    "year": 1965,
+    "authors": "Brim and Ross",
+    "doi": "10.2135/cropsci1966.0011183X000600030041x"
+   }
+  },
+  {
+   "id": "pickett-71",
+   "name": "Pickett 71",
+   "type": "cultivar",
+   "year": 1971,
+   "year_published": 1971,
+   "era": "foundations",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "nematode",
+    "disease"
+   ],
+   "headline": "Pickett's cyst-nematode resistance plus Phytophthora resistance.",
+   "story": "Pickett × a Phytophthora-resistant Lee type, from a cooperative regional programme (Mississippi and Tennessee).",
+   "firsts": [],
+   "results": [
+    "Highly resistant to SCN races 1 and 3; resistant to Phytophthora rot"
+   ],
+   "doc": "article",
+   "reg": "Reg. No. 87",
+   "accessions": [
+    {
+     "accid": "PI 548982",
+     "name": "Pickett 71",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548982",
+     "pedigree": "'Pickett' x pytophthora resistant 'Lee' type",
+     "origin": "Developed – Mississippi, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548982"
+    },
+    {
+     "accid": "PI 548982",
+     "name": "Pickett 71",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548982",
+     "pedigree": "'Pickett' x pytophthora resistant 'Lee' type",
+     "origin": "Developed – Mississippi, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548982"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VI",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Imperfect black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Protein": [
+      43.3,
+      2,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.1,
+      2,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      9.6,
+      2,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      65.0,
+      2,
+      "cm"
+     ],
+     "Yield": [
+      1.2,
+      2,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      3.0,
+      2,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      21.1,
+      2,
+      "% of oil"
+     ],
+     "Linolenic": [
+      8.8,
+      2,
+      "% of oil"
+     ],
+     "Palmitic": [
+      11.7,
+      2,
+      "% of oil"
+     ]
+    },
+    "resistant": [
+     "Cyst nematode race 1",
+     "Cyst nematode race 3",
+     "Cyst nematode race 5"
+    ],
+    "studies": 3
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Black Brown",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of pickett 71 soybeans",
+    "journal": "CROP SCIENCE",
+    "volume": "11",
+    "pages": "603-&",
+    "year": 1971,
+    "authors": "Hartwig et. al.",
+    "doi": "10.2135/cropsci1971.0011183X001100040063x"
+   }
+  },
+  {
+   "id": "ransom",
+   "name": "Ransom",
+   "type": "cultivar",
+   "year": 1973,
+   "year_published": 1973,
+   "era": "foundations",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield"
+   ],
+   "headline": "A Group VII cultivar from a long Roanoke-Ogden-Lee lineage.",
+   "story": "(N55-5931 × N55-3818) × D56-1185, tested as N64-2430. Ransom is an ancestor of Brim and many later lines.",
+   "firsts": [],
+   "results": [],
+   "doc": "article",
+   "reg": "Reg.no.95",
+   "accessions": [
+    {
+     "accid": "PI 548989",
+     "name": "Ransom",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548989",
+     "pedigree": "(N55-5931 x N55-3818) x D56-1185 N55-3818 from (N45-2994 x x Ogden) x (N44-92 x N48-1867). N45-2994: Ralsoy x Ogden; N44-92: Haberlandt x Ogden; N48-1867: Roanoke x N45-745 (Ogden x CNS); N55-5931: Roanoke x D49-2491. (cont. in narr)",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548989"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Tawny",
+     "Pod color": "Tan",
+     "Hilum color": "Black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Protein": [
+      41.2,
+      2,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      22.5,
+      2,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      13.8,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      100.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      1.8,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      24.2,
+      2,
+      "% of oil"
+     ],
+     "Linolenic": [
+      7.2,
+      2,
+      "% of oil"
+     ],
+     "Palmitic": [
+      10.5,
+      2,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 5
+   },
+   "described": {
+    "flower_pubescence": "PT",
+    "hilum": "Black",
+    "seed_coat": "various (1 br/2bl/14 Y)"
+   },
+   "citation": {
+    "title": "Registration of ransom soybeans",
+    "journal": "CROP SCIENCE",
+    "volume": "13",
+    "pages": "130",
+    "year": 1973,
+    "authors": "Brim, CA and C Elledge",
+    "doi": "10.2135/cropsci1973.0011183X001300010051x"
+   }
+  },
+  {
+   "id": "nc101-to-nc112",
+   "name": "NC101 to NC112",
+   "type": "germplasm set",
+   "year": 1986,
+   "year_published": 1986,
+   "era": "quality",
+   "mg": "VI and VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "protein",
+    "research"
+   ],
+   "headline": "Twelve lines that show what recurrent selection did to seed protein.",
+   "story": "Paired lines from the start and the end of long recurrent selection for protein in two populations, released to study how seeds accumulate protein.",
+   "firsts": [],
+   "results": [
+    "Cycles 0 and 9 of population IA (NC101-NC106); cycles 0 and 6 of population IIA (NC107-NC112)"
+   ],
+   "doc": "article",
+   "reg": "GP-77, GP-88",
+   "accessions": [
+    {
+     "accid": "PI 605411",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+605411",
+     "pedigree": "Developed from Selection Cycle 6 in population IIA (from the first backcross of 9 unadapted plant introductions with high percent seed protein to the recurrent parent, D49-2491)",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI605411"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Pod color": "Brown",
+     "Hilum color": "Brown",
+     "Seed coat color": "Yellow"
+    },
+    "num": {},
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "Various, Depending on the NC No. line",
+    "hilum": "",
+    "seed_coat": ""
+   },
+   "citation": {
+    "title": "Registration of nc-101 to nc-112 soybean germplasm lines contrasting in percent seed protein",
+    "journal": "CROP SCIENCE",
+    "volume": "26",
+    "pages": "841-842",
+    "year": 1986,
+    "authors": "Carter, et. al.",
+    "doi": "10.2135/cropsci1986.0011183X002600040057x"
+   }
+  },
+  {
+   "id": "johnston",
+   "name": "Johnston",
+   "type": "cultivar",
+   "year": 1987,
+   "year_published": 1987,
+   "era": "quality",
+   "mg": "VIII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "disease"
+   ],
+   "headline": "A Group VIII cultivar, and parent of Holladay.",
+   "story": "The registration article was not available here; see the citation for details.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "Reg.no.205",
+   "accessions": [
+    {
+     "accid": "PI 508267",
+     "name": "Johnston",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+508267",
+     "pedigree": "N70-2173 (Hampton x Ransom) x Hutton",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI508267"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VIII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Tawny",
+     "Pod color": "Tan",
+     "Hilum color": "Black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Protein": [
+      41.5,
+      1,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      20.1,
+      1,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      14.8,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      99.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      2.8,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.5,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      19.7,
+      1,
+      "% of oil"
+     ],
+     "Linolenic": [
+      7.1,
+      1,
+      "% of oil"
+     ],
+     "Palmitic": [
+      11.4,
+      1,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 5
+   },
+   "described": {
+    "flower_pubescence": "PT",
+    "hilum": "Black",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of johnston soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "27",
+    "pages": "1093",
+    "year": 1987,
+    "authors": "Burton et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "young",
+   "name": "Young",
+   "type": "cultivar",
+   "year": 1987,
+   "year_published": 1987,
+   "era": "quality",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "disease"
+   ],
+   "headline": "A high-yielding Group VI cultivar, and parent of Brim, N6001 and N6002.",
+   "story": "The registration article was not available here; see the citation for details.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "Reg.no.204",
+   "accessions": [
+    {
+     "accid": "PI 508266",
+     "name": "Young",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+508266",
+     "pedigree": "Davis/Essex",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI508266"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VI",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Buff",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Protein": [
+      44.2,
+      5,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.4,
+      5,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      12.1,
+      4,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      101.2,
+      4,
+      "cm"
+     ],
+     "Yield": [
+      2.7,
+      4,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.8,
+      4,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      20.6,
+      5,
+      "% of oil"
+     ],
+     "Linolenic": [
+      7.3,
+      5,
+      "% of oil"
+     ],
+     "Palmitic": [
+      12.3,
+      5,
+      "% of oil"
+     ]
+    },
+    "resistant": [
+     "Frogeye race 11"
+    ],
+    "studies": 12
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of young soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "27",
+    "pages": "1093",
+    "year": 1987,
+    "authors": "Burton et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "brim",
+   "name": "Brim",
+   "type": "cultivar",
+   "year": 1990,
+   "year_published": 1994,
+   "era": "quality",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "disease"
+   ],
+   "headline": "High productivity and mosaic-virus resistance in Group VI.",
+   "story": "Young × N73-1102 (Tracy × Ransom), advanced by single-seed descent. Brim is a parent of NC-Roy.",
+   "firsts": [],
+   "results": [],
+   "doc": "article",
+   "reg": "CV-309",
+   "accessions": [
+    {
+     "accid": "PI 548986",
+     "name": "Brim",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548986",
+     "pedigree": "Young x N73-1102 N73-1102 is from Tracy x Ransom",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548986"
+    },
+    {
+     "accid": "PI 548986",
+     "name": "Brim",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+548986",
+     "pedigree": "Young x N73-1102 N73-1102 is from Tracy x Ransom",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI548986"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VI",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Gray",
+     "Pod color": "Brown",
+     "Hilum color": "Buff",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Protein": [
+      45.2,
+      8,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      18.0,
+      8,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      11.0,
+      8,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      104.0,
+      8,
+      "cm"
+     ],
+     "Yield": [
+      3.1,
+      8,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.4,
+      8,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      21.0,
+      8,
+      "% of oil"
+     ],
+     "Linolenic": [
+      7.3,
+      8,
+      "% of oil"
+     ],
+     "Palmitic": [
+      12.2,
+      8,
+      "% of oil"
+     ]
+    },
+    "resistant": [
+     "Frogeye race 11"
+    ],
+    "studies": 8
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of brim soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "34",
+    "pages": "301",
+    "year": 1994,
+    "authors": "Burton, et. al.",
+    "doi": "10.2135/cropsci1994.0011183X003400010058x"
+   }
+  },
+  {
+   "id": "c1726-c1727",
+   "name": "C1726 and C1727",
+   "type": "germplasm",
+   "year": 1990,
+   "year_published": 1990,
+   "era": "quality",
+   "mg": null,
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "fatty",
+    "research"
+   ],
+   "headline": "Mutants of Century with lower and higher palmitic acid.",
+   "story": "Found among ethyl methanesulfonate-treated Century plants in a programme with Purdue: C1726 low, C1727 high.",
+   "firsts": [],
+   "results": [
+    "Palmitic acid 8.5% (C1726) and 17.2% (C1727) of the oil, against normal levels in Century"
+   ],
+   "doc": "article",
+   "reg": "GP-116, GP-117",
+   "accessions": [],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PT",
+    "hilum": "Black",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of c1726 and c1727 soybean germplasm with altered levels of palmitic acid",
+    "journal": "CROP SCIENCE",
+    "volume": "30",
+    "pages": "240",
+    "year": 1990,
+    "authors": "J.R. WILCOX* AND J.F. CAVINS",
+    "doi": "10.2135/cropsci1990.0011183X003000010069x"
+   }
+  },
+  {
+   "id": "holladay",
+   "name": "Holladay",
+   "type": "cultivar",
+   "year": 1993,
+   "year_published": 1996,
+   "era": "quality",
+   "mg": "V (early)",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield"
+   ],
+   "headline": "A productive, lodging-resistant early Group V cultivar and a prolific parent.",
+   "story": "N77-179 × Johnston. Holladay is a parent of NC-Roy and NC-Miller.",
+   "firsts": [],
+   "results": [],
+   "doc": "article",
+   "reg": "CV-341",
+   "accessions": [
+    {
+     "accid": "PI 572239",
+     "name": "Holladay",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+572239",
+     "pedigree": "N77-179 x Johnston",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI572239"
+    },
+    {
+     "accid": "PI 572239",
+     "name": "Holladay",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+572239",
+     "pedigree": "N77-179 x Johnston",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI572239"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "V",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Imperfect black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Protein": [
+      39.0,
+      4,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.2,
+      4,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      13.8,
+      4,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      77.0,
+      4,
+      "cm"
+     ],
+     "Yield": [
+      3.8,
+      4,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      1.6,
+      4,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      18.7,
+      4,
+      "% of oil"
+     ],
+     "Linolenic": [
+      8.1,
+      4,
+      "% of oil"
+     ],
+     "Palmitic": [
+      11.9,
+      4,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 4
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Black",
+    "seed_coat": ""
+   },
+   "citation": {
+    "title": "Registration of `Holladay' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "36",
+    "pages": "467",
+    "year": 1996,
+    "authors": "Burton, et. al.",
+    "doi": "10.2135/cropsci1996.0011183X003600020045x"
+   }
+  },
+  {
+   "id": "clifford",
+   "name": "Clifford",
+   "type": "cultivar",
+   "year": 1994,
+   "year_published": 1997,
+   "era": "quality",
+   "mg": "V",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "disease"
+   ],
+   "headline": "Productivity, lodging resistance and mosaic-virus resistance in Group V.",
+   "story": "N77-114 × N77-179. Named for Clifford Elledge, a technician in the NC State soybean programme from 1946 to 1977.",
+   "firsts": [],
+   "results": [],
+   "doc": "article",
+   "reg": "CV-363",
+   "accessions": [
+    {
+     "accid": "PI 596414",
+     "name": "Clifford",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+596414",
+     "pedigree": "N77-114 x N77-179",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI596414"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "V",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Tawny",
+     "Pod color": "Tan",
+     "Hilum color": "Brown",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Protein": [
+      41.7,
+      3,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.7,
+      3,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      14.8,
+      3,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      64.7,
+      3,
+      "cm"
+     ],
+     "Yield": [
+      3.6,
+      3,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      1.5,
+      3,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      18.9,
+      3,
+      "% of oil"
+     ],
+     "Linolenic": [
+      7.0,
+      3,
+      "% of oil"
+     ],
+     "Palmitic": [
+      13.0,
+      3,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 5
+   },
+   "described": {
+    "flower_pubescence": "PT",
+    "hilum": "Brown",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `Clifford' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "37",
+    "pages": "1980",
+    "year": 1997,
+    "authors": "Burton, et. al.",
+    "doi": "10.2135/cropsci1997.0011183X003700060057x"
+   }
+  },
+  {
+   "id": "n79-2077-12",
+   "name": "N79-2077-12",
+   "type": "germplasm",
+   "year": 1994,
+   "year_published": 1994,
+   "era": "quality",
+   "mg": null,
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "fatty"
+   ],
+   "headline": "An early low-palmitic source.",
+   "story": "Later combined with C1726 to make C1943. The registration article was not available here.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "GP-154",
+   "accessions": [
+    {
+     "accid": "PI 568260",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+568260",
+     "pedigree": "F9 derived line selected from recurrent selection population whose parents were PI 90406, PI 92567 and N69-2774",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI568260"
+    },
+    {
+     "accid": "PI 568260",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+568260",
+     "pedigree": "F9 derived line selected from recurrent selection population whose parents were PI 90406, PI 92567 and N69-2774",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI568260"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Pod color": "Tan",
+     "Hilum color": "Buff",
+     "Seed coat color": "Yellow"
+    },
+    "num": {},
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of n79-2077-12 and n87-2122-4, 2 soybean germplasm lines with reduced palmitic acid in seed oil",
+    "journal": "CROP SCIENCE",
+    "volume": "34",
+    "pages": "313",
+    "year": 1994,
+    "authors": "Burton, et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "n87-2122-4",
+   "name": "N87-2122-4",
+   "type": "germplasm",
+   "year": 1994,
+   "year_published": 1994,
+   "era": "quality",
+   "mg": null,
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "fatty"
+   ],
+   "headline": "Reduced palmitic acid.",
+   "story": "The registration article was not available here.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "GP-155",
+   "accessions": [
+    {
+     "accid": "PI 568261",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+568261",
+     "pedigree": "F6 derived line from N78-2245/N79-2077",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI568261"
+    },
+    {
+     "accid": "PI 568261",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+568261",
+     "pedigree": "F6 derived line from N78-2245/N79-2077",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI568261"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Pod color": "Tan",
+     "Hilum color": "Buff",
+     "Seed coat color": "Yellow"
+    },
+    "num": {
+     "Protein": [
+      47.9,
+      2,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      21.2,
+      2,
+      "% of seed dry weight"
+     ],
+     "Oleic": [
+      37.7,
+      2,
+      "% of oil"
+     ],
+     "Linolenic": [
+      3.7,
+      2,
+      "% of oil"
+     ],
+     "Palmitic": [
+      5.7,
+      2,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 3
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of n79-2077-12 and n87-2122-4, 2 soybean germplasm lines with reduced palmitic acid in seed oil",
+    "journal": "CROP SCIENCE",
+    "volume": "34",
+    "pages": "313",
+    "year": 1994,
+    "authors": "Burton, et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "n88-480",
+   "name": "N88-480",
+   "type": "germplasm",
+   "year": 1994,
+   "year_published": 1994,
+   "era": "quality",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "oil",
+    "research"
+   ],
+   "headline": "High seed oil from recurrent selection.",
+   "story": "From the fourth cycle of a population selected for oil (described in the NC-Raleigh article); paternal parent of NC-Raleigh.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "GP-156",
+   "accessions": [
+    {
+     "accid": "PI 568262",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+568262",
+     "pedigree": "F3 from fourth cycle of a random mating population involving Arksoy, Ogden, Lee, Roanoke, Jackson, D60-8107 and N69-2774",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI568262"
+    },
+    {
+     "accid": "PI 568262",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+568262",
+     "pedigree": "F3 from fourth cycle of a random mating population involving Arksoy, Ogden, Lee, Roanoke, Jackson, D60-8107 and N69-2774",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI568262"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Hilum color": "Brown w/black",
+     "Seed coat color": "Yellow"
+    },
+    "num": {},
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "WT",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of n88-480, a soybean germplasm line with a high-concentration of oil in seeds",
+    "journal": "CROP SCIENCE",
+    "volume": "34",
+    "pages": "313-314",
+    "year": 1994,
+    "authors": "Burton & Wilson",
+    "doi": null
+   }
+  },
+  {
+   "id": "pearl",
+   "name": "Pearl",
+   "type": "cultivar",
+   "year": 1994,
+   "year_published": 1995,
+   "era": "quality",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "food"
+   ],
+   "headline": "Bred for natto.",
+   "story": "A special-purpose small-seeded cultivar; seed was screened through 0.48 cm holes during development. Its Vance parent has a wild or semi-wild ancestor.",
+   "firsts": [],
+   "results": [],
+   "doc": "article",
+   "reg": "CV-339",
+   "accessions": [
+    {
+     "accid": "PI 583367",
+     "name": "Pearl",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+583367",
+     "pedigree": "G80-1515 x Vance. G80-1515 = Pickett 71 x Bedford. Vance = Essex x unknown wild or semiwild soybean.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI583367"
+    },
+    {
+     "accid": "PI 583367",
+     "name": "Pearl",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+583367",
+     "pedigree": "G80-1515 x Vance. G80-1515 = Pickett 71 x Bedford. Vance = Essex x unknown wild or semiwild soybean.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI583367"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Yellow",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Protein": [
+      41.9,
+      2,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      17.5,
+      2,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      7.5,
+      2,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      86.0,
+      2,
+      "cm"
+     ],
+     "Yield": [
+      3.0,
+      2,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      3.0,
+      2,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      16.1,
+      2,
+      "% of oil"
+     ],
+     "Linolenic": [
+      8.8,
+      2,
+      "% of oil"
+     ],
+     "Palmitic": [
+      12.6,
+      2,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 2
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of pearl soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "35",
+    "pages": "1713",
+    "year": 1995,
+    "authors": "Carter, et. al.",
+    "doi": "10.2135/cropsci1995.0011183X003500060042x"
+   }
+  },
+  {
+   "id": "c1943",
+   "name": "C1943",
+   "type": "germplasm",
+   "year": 1996,
+   "year_published": 1998,
+   "era": "quality",
+   "mg": "III",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "fatty"
+   ],
+   "headline": "The northern partner of N94-2575, also near 4% palmitic acid.",
+   "story": "N79-2077-12 × C1726: two earlier low-palmitate sources combined.",
+   "firsts": [],
+   "results": [
+    "Palmitic acid ~40 g/kg"
+   ],
+   "doc": "article",
+   "reg": "GP-262",
+   "accessions": [
+    {
+     "accid": "PI 599811",
+     "name": "C1943",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+599811",
+     "pedigree": "N79-2077-12 X C1726.",
+     "origin": "Developed – Indiana, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI599811"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Pod color": "Brown",
+     "Hilum color": "Brown",
+     "Seed coat color": "Yellow"
+    },
+    "num": {
+     "Protein": [
+      43.8,
+      1,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.6,
+      1,
+      "% of seed dry weight"
+     ],
+     "Oleic": [
+      27.0,
+      1,
+      "% of oil"
+     ],
+     "Linolenic": [
+      6.1,
+      1,
+      "% of oil"
+     ],
+     "Palmitic": [
+      4.1,
+      1,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 2
+   },
+   "described": {
+    "flower_pubescence": "",
+    "hilum": "",
+    "seed_coat": ""
+   },
+   "citation": {
+    "title": "Registration of low palmitic acid soybean germplasm lines N94-2575 and C1943",
+    "journal": "CROP SCIENCE",
+    "volume": "38",
+    "pages": "1407",
+    "year": 1998,
+    "authors": "Burton, et. al.",
+    "doi": "10.2135/cropsci1998.0011183X003800050059x"
+   }
+  },
+  {
+   "id": "graham",
+   "name": "Graham",
+   "type": "cultivar",
+   "year": 1996,
+   "year_published": 1997,
+   "era": "quality",
+   "mg": "V",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "exotic"
+   ],
+   "headline": "A Group V cultivar for sandy coastal soils, with Midwestern genes.",
+   "story": "N77-114 × Pixie. A quarter of Graham's pedigree is Midwestern, unusual for southern Group V cultivars at the time.",
+   "firsts": [
+    "Only Group V cultivar then tracing more than 10% of its pedigree to Midwestern germplasm"
+   ],
+   "results": [],
+   "doc": "article",
+   "reg": "CV-352",
+   "accessions": [
+    {
+     "accid": "PI 594922",
+     "name": "Graham",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+594922",
+     "pedigree": "N77-114 x Pixie.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI594922"
+    },
+    {
+     "accid": "PI 594922",
+     "name": "Graham",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+594922",
+     "pedigree": "N77-114 x Pixie.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI594922"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "V",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Brown",
+     "Hilum color": "Light buff",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Dull"
+    },
+    "num": {
+     "Protein": [
+      40.3,
+      6,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      20.9,
+      6,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      13.2,
+      6,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      74.3,
+      6,
+      "cm"
+     ],
+     "Yield": [
+      3.5,
+      6,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      1.8,
+      6,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      20.6,
+      6,
+      "% of oil"
+     ],
+     "Linolenic": [
+      6.5,
+      6,
+      "% of oil"
+     ],
+     "Palmitic": [
+      12.5,
+      6,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 3
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `Graham' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "37",
+    "pages": "293-294",
+    "year": 1997,
+    "authors": "Carter, et. al.",
+    "doi": "10.2135/cropsci1997.0011183X003700010064x"
+   }
+  },
+  {
+   "id": "n94-2575",
+   "name": "N94-2575",
+   "type": "germplasm",
+   "year": 1996,
+   "year_published": 1998,
+   "era": "quality",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "fatty"
+   ],
+   "headline": "About 4% palmitic acid: low saturated fat in a southern line.",
+   "story": "Released with C1943 from a collaboration with Purdue, combining low-palmitate sources.",
+   "firsts": [],
+   "results": [
+    "Palmitic acid ~40 g/kg, 60-70 g/kg below cultivars; total saturates ~70 g/kg"
+   ],
+   "doc": "article",
+   "reg": "GP-261",
+   "accessions": [
+    {
+     "accid": "PI 602455",
+     "name": "N94-2575",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+602455",
+     "pedigree": "(N90-2013 x CI726) sel. x N88-431(2).",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI602455"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Pod color": "Brown",
+     "Hilum color": "Black",
+     "Seed coat color": "Yellow"
+    },
+    "num": {},
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "",
+    "hilum": "",
+    "seed_coat": ""
+   },
+   "citation": {
+    "title": "Registration of low palmitic acid soybean germplasm lines N94-2575 and C1943",
+    "journal": "CROP SCIENCE",
+    "volume": "38",
+    "pages": "1407",
+    "year": 1998,
+    "authors": "Burton, et. al.",
+    "doi": "10.2135/cropsci1998.0011183X003800050059x"
+   }
+  },
+  {
+   "id": "prolina",
+   "name": "Prolina",
+   "type": "cultivar",
+   "year": 1996,
+   "year_published": 1999,
+   "era": "quality",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "protein"
+   ],
+   "headline": "High seed protein, harvested from a long recurrent-selection programme.",
+   "story": "Prolina came from the first cycle of population NRS4, made by crossing high-protein lines from cycle 7 of an older protein selection population with Bragg, Ransom and Davis.",
+   "firsts": [],
+   "results": [
+    "High-protein parents carried 470-490 g/kg seed protein"
+   ],
+   "doc": "article",
+   "reg": "CV-393",
+   "accessions": [
+    {
+     "accid": "PI 597389",
+     "name": "Prolina",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+597389",
+     "pedigree": "Bulk of 2 F8-derived lines selected from the first cycle of a recurrent selection population designated NRS4. The population originated from matings of 10 high-protein lines with cultivars Bragg, Ransom, and Davis.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI597389"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VI",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Imperfect black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Protein": [
+      47.5,
+      3,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      18.9,
+      3,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      12.4,
+      2,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      113.5,
+      2,
+      "cm"
+     ],
+     "Yield": [
+      2.2,
+      2,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      3.0,
+      2,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      22.7,
+      3,
+      "% of oil"
+     ],
+     "Linolenic": [
+      6.9,
+      3,
+      "% of oil"
+     ],
+     "Palmitic": [
+      12.5,
+      3,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 4
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `Prolina' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "39",
+    "pages": "294-295",
+    "year": 1999,
+    "authors": "Burton et. al.",
+    "doi": "10.2135/cropsci1999.0011183X003900010066x"
+   }
+  },
+  {
+   "id": "n7001",
+   "name": "N7001",
+   "type": "cultivar",
+   "year": 2000,
+   "year_published": 2003,
+   "era": "diversity",
+   "mg": "VII",
+   "exotic_pct": 50,
+   "exotic": "PI 416937 (Japan) 50%",
+   "tags": [
+    "exotic",
+    "yield"
+   ],
+   "headline": "The first U.S. cultivar with the Japanese landrace PI 416937 in its pedigree.",
+   "story": "N77-114 × PI 416937. Released for high yield and a pedigree unlike other North American cultivars, N7001 opened a lineage that runs through N7002, N8001 and USDA-N8002 to USDA-N7005.",
+   "firsts": [
+    "First public U.S. cultivar with PI 416937 in its pedigree"
+   ],
+   "results": [],
+   "doc": "article",
+   "reg": "CV-444",
+   "accessions": [
+    {
+     "accid": "PI 615694",
+     "name": "N7001",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+615694",
+     "pedigree": "N77-114 (USDA-ARS breeding line) x PI 416937 (old cv. from Japan).",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI615694"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Brown",
+     "Hilum color": "Imperfect black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Dull"
+    },
+    "num": {
+     "Protein": [
+      40.3,
+      1,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.8,
+      1,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      12.4,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      84.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      2.8,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      20.3,
+      1,
+      "% of oil"
+     ],
+     "Linolenic": [
+      7.7,
+      1,
+      "% of oil"
+     ],
+     "Palmitic": [
+      11.6,
+      1,
+      "% of oil"
+     ]
+    },
+    "resistant": [
+     "Frogeye race 11"
+    ],
+    "studies": 2
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Imp. Black",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `N7001' soyhean",
+    "journal": "CROP SCIENCE",
+    "volume": "43",
+    "pages": "1126-1127",
+    "year": 2003,
+    "authors": "Carter, et. al.",
+    "doi": "10.2135/cropsci2003.1126"
+   }
+  },
+  {
+   "id": "n7101",
+   "name": "N7101",
+   "type": "cultivar",
+   "year": 2000,
+   "year_published": 2003,
+   "era": "diversity",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "food"
+   ],
+   "headline": "Small seed for the Japanese soyfoods export market.",
+   "story": "Released for its potential in exports to Japan, N7101 later became a parent of the smaller-seeded N8101.",
+   "firsts": [],
+   "results": [],
+   "doc": "article",
+   "reg": "CV-447",
+   "accessions": [
+    {
+     "accid": "PI 619616",
+     "name": "N7101",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+619616",
+     "pedigree": "Vance x Jizuka (PI 561386).",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI619616"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Yellow",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Seed weight": [
+      6.1,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      90.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      1.2,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.5,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ]
+    },
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Clear",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `N7101' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "43",
+    "pages": "1127-1128",
+    "year": 2003,
+    "authors": "Carter, et. al.",
+    "doi": "10.2135/cropsci2003.1127"
+   }
+  },
+  {
+   "id": "nc-roy",
+   "name": "NC-Roy",
+   "type": "cultivar",
+   "year": 2001,
+   "year_published": 2005,
+   "era": "diversity",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "disease"
+   ],
+   "headline": "A high-yielding Group VI alternative from Holladay × Brim.",
+   "story": "NC-Roy became the yield check that many later Group VI releases are measured against.",
+   "firsts": [],
+   "results": [
+    "Good lodging resistance and resistance to Soybean mosaic virus"
+   ],
+   "doc": "article",
+   "reg": "CV-475",
+   "accessions": [
+    {
+     "accid": "PI 617045",
+     "name": "NC-Roy",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+617045",
+     "pedigree": "Holladay x Brim",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI617045"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VI",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Gray",
+     "Pod color": "Brown",
+     "Hilum color": "Buff",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Protein": [
+      42.5,
+      2,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      19.1,
+      2,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      10.9,
+      2,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      83.5,
+      2,
+      "cm"
+     ],
+     "Yield": [
+      3.3,
+      2,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.8,
+      2,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      18.6,
+      2,
+      "% of oil"
+     ],
+     "Linolenic": [
+      8.2,
+      2,
+      "% of oil"
+     ],
+     "Palmitic": [
+      12.8,
+      2,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 4
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of 'NC-Roy' soybean",
+    "journal": "Crop science",
+    "volume": "45",
+    "pages": "2654–2655",
+    "year": 2005,
+    "authors": "Burton et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "n98-4445a",
+   "name": "N98-4445A",
+   "type": "germplasm",
+   "year": 2002,
+   "year_published": 2006,
+   "era": "diversity",
+   "mg": "IV",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "fatty"
+   ],
+   "headline": "Mid-oleic oil, above anything in the U.S. germplasm collection.",
+   "story": "About 55% oleic acid in the oil, with linolenic acid falling below 3% as a side effect: a source for breeding mid-oleic varieties without transgenes.",
+   "firsts": [],
+   "results": [
+    "Oleic acid ~550 g/kg, 340-380 g/kg above commercial varieties and 47 g/kg above the highest in the U.S. collection",
+    "Linolenic acid below 30 g/kg"
+   ],
+   "doc": "article",
+   "reg": "GP-313",
+   "accessions": [
+    {
+     "accid": "PI 636691",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+636691",
+     "pedigree": "N94-2473 X (N93-2007-4 X N92-3907)",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI636691"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Hilum color": "Brown",
+     "Seed coat color": "Yellow"
+    },
+    "num": {},
+    "resistant": [
+     "Southern stem canker",
+     "Frogeye race 11"
+    ],
+    "studies": 4
+   },
+   "described": {
+    "flower_pubescence": "WT",
+    "hilum": "Brown",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of N98-4445A mid-oleic soybean germplasm line",
+    "journal": "CROP SCIENCE",
+    "volume": "46",
+    "pages": "1010-1012",
+    "year": 2006,
+    "authors": "Burton et. al.",
+    "doi": "10.2135/cropsci2004-0769"
+   }
+  },
+  {
+   "id": "nc-raleigh",
+   "name": "NC-Raleigh",
+   "type": "cultivar",
+   "year": 2002,
+   "year_published": 2006,
+   "era": "diversity",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "oil",
+    "disease",
+    "food"
+   ],
+   "headline": "High yield, small seed and high oil, with a long list of disease resistances.",
+   "story": "From N85-492 × the high-oil recurrent-selection line N88-480. NC-Raleigh out-yielded Pioneer 97B61 in North Carolina trials and resists Soybean mosaic virus, stem canker, bacterial pustule and frogeye leaf spot.",
+   "firsts": [],
+   "results": [
+    "336 kg/ha more than Pioneer 97B61 (3001 kg/ha) in NC Official Variety Trials, 1999-2001"
+   ],
+   "doc": "article",
+   "reg": "CV-485",
+   "accessions": [
+    {
+     "accid": "PI 641156",
+     "name": "NC-Raleigh",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+641156",
+     "pedigree": "NC-Raleigh is an F5-derived selection from the cross of USDA breeding line N85-492 and USDA germplasm release N88-480. N85-492 was derived from N77-179 x 'Johnston'. N77-179 was selected from the cross of N70-1549 x N72-3213. N70-1549 was developed from the cross of 'Dare' x D65-6765. D65-6765 was derived from D58-3358 x D59-9289. D58-3358 was derived from 'Jackson'(4) x D49-2491. D49-2491 was a sister line of 'Lee', developed from the cross of 'S-100' x 'CNS'. D59-9289 was developed from the cross of D51-4877 x D55-4168. D51-4877 was derived from the cross of 'Roanoke' x N45-745. N45-745 was derived from 'Ogden' x CNS. D55-4168 was derived from the cross of Ogden x 'Biloxi'. N72-3213 was derived from the cross of D67-B5 x D64-2451. D67-B5 was derived from D62-7816 x Lee. D62-7816 was derived from D49-2491(5) x PI181537. D64-2451 was a sister line of 'Ransom'. The paternal parent of NC-Raleigh was N88-480, an F3 derived breeding line selected from the fourth cycle of a recurrent selection population improvement program for higher seed oil concentration. The parents of the original population were 'Arksoy', Ogden, Lee, Roanoke, D60-8107, Jackson, and N69-2774 (USDA-ARS, 2005e). D60-8017 was derived from the cross of D51-4877 x D55-4168. D51-4877 was derived from Roanoke x N45-745. N69-2774 is the original maintainer source for the male sterile gene of unknown pedigree",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI641156"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Tawny",
+     "Pod color": "Tan",
+     "Hilum color": "Brown w/black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Dull"
+    },
+    "num": {
+     "Seed weight": [
+      12.1,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      90.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      3.1,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      3.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ]
+    },
+    "resistant": [],
+    "studies": 3
+   },
+   "described": {
+    "flower_pubescence": "WT",
+    "hilum": "Black Brown",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `NC-Raleigh' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "46",
+    "pages": "2710-2711",
+    "year": 2006,
+    "authors": "Burton et. al.",
+    "doi": "10.2135/cropsci2005.11.0410"
+   }
+  },
+  {
+   "id": "n6201",
+   "name": "N6201",
+   "type": "cultivar",
+   "year": 2003,
+   "year_published": 2003,
+   "era": "diversity",
+   "mg": "VI",
+   "exotic_pct": 50,
+   "exotic": "Nakasennari (Japan) 50%",
+   "tags": [
+    "food",
+    "exotic",
+    "disease"
+   ],
+   "headline": "Large seed for soyfoods, from a Japanese cultivar.",
+   "story": "The registration article was not available here; see the citation for details.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "CV-446",
+   "accessions": [
+    {
+     "accid": "PI 619615",
+     "name": "N6201",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+619615",
+     "pedigree": "Nakasennari x Young. Young was a widely grown variety in the southeastern U.S. in the 1980's. Nakasennari (PI 507079) is a Japanese variety.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI619615"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VI",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Yellow",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Seed weight": [
+      17.4,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      105.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      3.5,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      3.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ]
+    },
+    "resistant": [],
+    "studies": 2
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Clear",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `N6201' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "43",
+    "pages": "1125-1126",
+    "year": 2003,
+    "authors": "Carter",
+    "doi": null
+   }
+  },
+  {
+   "id": "n7102",
+   "name": "N7102",
+   "type": "cultivar",
+   "year": 2003,
+   "year_published": 2003,
+   "era": "diversity",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "food",
+    "disease"
+   ],
+   "headline": "A Group VII cultivar for soyfoods.",
+   "story": "The registration article was not available here; see the citation for details.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "CV-448",
+   "accessions": [
+    {
+     "accid": "PI 619617",
+     "name": "N7102",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+619617",
+     "pedigree": "Vance x Jizuka (PI 561386).",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI619617"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Yellow",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Seed weight": [
+      7.1,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      67.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      2.7,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ]
+    },
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Clear",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `N7102' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "43",
+    "pages": "1128-1129",
+    "year": 2003,
+    "authors": "Carter, et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "n7103",
+   "name": "N7103",
+   "type": "cultivar",
+   "year": 2003,
+   "year_published": 2003,
+   "era": "diversity",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "yield",
+    "food",
+    "disease"
+   ],
+   "headline": "Lodging-resistant Group VII cultivar, later the adapted parent of the wild-soybean Core Set.",
+   "story": "The registration article was not available here; see the citation for details.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "CV-445",
+   "accessions": [
+    {
+     "accid": "PI 615695",
+     "name": "N7103",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+615695",
+     "pedigree": "NTCPR90-143 x Pearl.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI615695"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "White",
+     "Pubescence color": "Gray",
+     "Pod color": "Brown",
+     "Hilum color": "Yellow",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Protein": [
+      44.2,
+      1,
+      "% of seed dry weight"
+     ],
+     "Oil": [
+      15.9,
+      1,
+      "% of seed dry weight"
+     ],
+     "Seed weight": [
+      6.6,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      68.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      2.4,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ],
+     "Oleic": [
+      16.7,
+      1,
+      "% of oil"
+     ],
+     "Linolenic": [
+      8.4,
+      1,
+      "% of oil"
+     ],
+     "Palmitic": [
+      12.3,
+      1,
+      "% of oil"
+     ]
+    },
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Clear",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `N7103' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "43",
+    "pages": "1128",
+    "year": 2003,
+    "authors": "Carter, et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "soyola",
+   "name": "Soyola",
+   "type": "cultivar",
+   "year": 2004,
+   "year_published": 2004,
+   "era": "diversity",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "fatty",
+    "yield"
+   ],
+   "headline": "Reduced linolenic acid in a high-yielding cultivar.",
+   "story": "The registration article was not available here; the unit's records describe high yield with reduced linolenic acid.",
+   "firsts": [],
+   "results": [],
+   "doc": "none",
+   "reg": "CV-462",
+   "accessions": [
+    {
+     "accid": "PI 61470",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+61470",
+     "pedigree": "",
+     "origin": "Collected – Khartoum, Sudan",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `Soyola' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "44",
+    "pages": "687-688",
+    "year": 2004,
+    "authors": "Burton et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "nc114-and-nc115",
+   "name": "NC114 and NC115",
+   "type": "germplasm",
+   "year": 2005,
+   "year_published": 2007,
+   "era": "diversity",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "food"
+   ],
+   "headline": "Small seed in determinate Group VI, as parents for soyfood cultivars.",
+   "story": "Near full sibs from small-seeded parents, including Pearl and a Vance-derived line with a wild or semi-wild ancestor.",
+   "firsts": [
+    "First public U.S. determinate Group VI germplasm with small seed"
+   ],
+   "results": [],
+   "doc": "article",
+   "reg": "GP-324",
+   "accessions": [
+    {
+     "accid": "PI 640432",
+     "name": "NC114",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+640432",
+     "pedigree": "NC114 is an F4-derived selection from the cross of two USDA small-seeded parents, soybean breeding line NTCPR90-143 and cultivar 'Pearl'. The parents of NTCPR90-143 were 'Gasoy 17' and 'Vance'. Vance was obtained from the cross of 'Essex' and an unknown wild (Glycine soja Sieb. and Zucc.) or semi-wild soybean.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI640432"
+    },
+    {
+     "accid": "PI 640433",
+     "name": "NC115",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+640433",
+     "pedigree": "NC115 is an F4-derived plant selection from the cross of two small-seeded USDA soybean breeding lines, EBH91-6 and N89-1284. EBH91-6 is a sub-line selected from 'Pearl' and is phenotypically identical to 'Pearl'. N89-1284 was developed from the cross of 'Essex' and 'Vance'.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI640433"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Pod color": "Tan",
+     "Hilum color": "Yellow",
+     "Seed coat color": "Yellow"
+    },
+    "num": {},
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Clear",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of NC114 and NC115 small-seeded soybean germplasm lines",
+    "journal": "CROP SCIENCE",
+    "volume": "47",
+    "pages": "450-451",
+    "year": 2007,
+    "authors": "Carter, et. al.",
+    "doi": "10.2135/cropsci2005.10.0354"
+   }
+  },
+  {
+   "id": "n7002",
+   "name": "N7002",
+   "type": "cultivar",
+   "year": 2006,
+   "year_published": 2007,
+   "era": "diversity",
+   "mg": "VII",
+   "exotic_pct": 25,
+   "exotic": "PI 416937 (Japan) 25%",
+   "tags": [
+    "yield",
+    "exotic"
+   ],
+   "headline": "High yield and a quarter-exotic pedigree in Group VII.",
+   "story": "N7001 × Cook. N7002 became a workhorse parent: USDA-N7005, USDA-N8002 and other later releases descend from it.",
+   "firsts": [],
+   "results": [
+    "Determinate Group VII, adapted to 30-37° N"
+   ],
+   "doc": "article",
+   "reg": "CV-492",
+   "accessions": [
+    {
+     "accid": "PI 647085",
+     "name": "N7002",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+647085",
+     "pedigree": "F4-derived selection from the cross N7001 x Cook",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI647085"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Imperfect black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Dull"
+    },
+    "num": {
+     "Seed weight": [
+      11.2,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      82.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      3.9,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ]
+    },
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Imp. Black",
+    "seed_coat": "yellow"
+   },
+   "citation": {
+    "title": "Registration of `N7002' soybean",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "1",
+    "pages": "93-94",
+    "year": 2007,
+    "authors": "Carter, et. al.",
+    "doi": "10.3198/jpr2006.12.0830crc"
+   }
+  },
+  {
+   "id": "nitraosy",
+   "name": "Nitrasoy",
+   "type": "cultivar",
+   "year": 2006,
+   "year_published": 2006,
+   "era": "diversity",
+   "mg": "VI",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "nfix",
+    "research"
+   ],
+   "headline": "A soybean that cannot nodulate, on purpose.",
+   "story": "Carrying the non-nodulating gene rj1, Nitrasoy depends on soil nitrogen. That makes it a legume crop for fields that receive animal waste, and a control for measuring how much nitrogen fixation contributes to yield.",
+   "firsts": [
+    "Non-nodulating cultivar released as an option for land application of animal waste"
+   ],
+   "results": [
+    "rj1 from PI 548192 via a Lee backcross line (D68-0099 × Cook)"
+   ],
+   "doc": "article",
+   "reg": "CV-483",
+   "accessions": [
+    {
+     "accid": "PI 642732",
+     "name": "Nitrasoy",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+642732",
+     "pedigree": "Nitrasoy is an F5-derived selection from the cross D68-0099/'Cook'. D68-0099 (PI573285) is a backcross derived breeding line from the cross of 'Lee'*9/PI548192. PI548192 is the donor parent of the non-nodulating gene, rj1, which when homozygous, prevents the nodulation of the soybean root system by Bradyrhizobium japonicum and Bradyrhizobium elkanii. Lee is a group VI maturity cultivar and Cook is a high yielding group VIII maturity cultivar.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI642732"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VI",
+     "Stem termination type": "Semi-determinate (intermediate between determinate and indeterminate)",
+     "Flower color": "Purple",
+     "Pubescence color": "Tawny",
+     "Pod color": "Tan",
+     "Hilum color": "Brown w/black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Seed weight": [
+      10.9,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      78.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      1.4,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      1.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ]
+    },
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "PT",
+    "hilum": "Black Brown",
+    "seed_coat": ""
+   },
+   "citation": {
+    "title": "Registration of `Nitrasoy' soybean",
+    "journal": "CROP SCIENCE",
+    "volume": "46",
+    "pages": "2709-2710",
+    "year": 2006,
+    "authors": "Burton et. al.",
+    "doi": "10.2135/cropsci2005.12.0503"
+   }
+  },
+  {
+   "id": "n8001",
+   "name": "N8001",
+   "type": "cultivar",
+   "year": 2007,
+   "year_published": 2008,
+   "era": "diversity",
+   "mg": "VIII",
+   "exotic_pct": 25,
+   "exotic": "PI 416937 (Japan) 25%",
+   "tags": [
+    "yield",
+    "exotic"
+   ],
+   "headline": "Group VIII yield with a quarter of its genes from a Japanese landrace.",
+   "story": "N7001 × Cook. N8001 carried the PI 416937 lineage into Group VIII at a time when few U.S. cultivars had any exotic parentage.",
+   "firsts": [],
+   "results": [
+    "Determinate Group VIII, adapted to 30-35° N"
+   ],
+   "doc": "article",
+   "reg": "CV-496",
+   "accessions": [
+    {
+     "accid": "PI 647086",
+     "name": "N8001",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+647086",
+     "pedigree": "F4-derived selection from the cross N7001 x Cook",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI647086"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VIII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Imperfect black",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Intermediate (between dull and shiny)"
+    },
+    "num": {
+     "Seed weight": [
+      16.0,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      89.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      4.7,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      3.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ]
+    },
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Imp. Black",
+    "seed_coat": ""
+   },
+   "citation": {
+    "title": "Registration of `N8001' soybean",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "2",
+    "pages": "22-23",
+    "year": 2008,
+    "authors": "Carter, et. al.",
+    "doi": "10.3198/jpr2007.03.0121crc"
+   }
+  },
+  {
+   "id": "n8101",
+   "name": "N8101",
+   "type": "cultivar",
+   "year": 2008,
+   "year_published": 2009,
+   "era": "diversity",
+   "mg": "VIII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "food"
+   ],
+   "headline": "The smallest-seeded Group VIII cultivar, for soyfoods.",
+   "story": "NC114 × N7101. N8101's seed weight was below every other Group VIII line tested, a trait wanted for natto and sprout markets, at the cost of commodity-level yield.",
+   "firsts": [],
+   "results": [
+    "Lowest 100-seed weight of any Group VIII cultivar or line in its tests (2003-2007)"
+   ],
+   "doc": "article",
+   "reg": "CV-498",
+   "accessions": [
+    {
+     "accid": "PI 654355",
+     "name": "N8101",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+654355",
+     "pedigree": "N8101 originated from the cross between small-seeded germplasm NC-114 and small-seeded cultivar 'N7101'. NC-114 was a selection from NTCPR90-143 x 'Pearl', small-seeded cultivar. NTCPR90-143 orginated from the cross 'Gasoy17' x 'Vance'. The pedigree of Vance, co-released by Virginia Tech, USDA-ARS and North Carolina State University, is uncertain, but it was derived from the cross of 'Essex' to either an unknown wild soybean (Glycine soja, Sien. and Zucc.) or a small-seeded soybean plant introduction. The parents of N7101 were small seeded types Vance and 'Jizuka'. Jizuka (PI 561386) is a small seeded Japanese cultivar.",
+     "origin": "Donated – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI654355"
+    }
+   ],
+   "traits": {
+    "cat": {
+     "Maturity group": "VIII",
+     "Stem termination type": "Determinate (stem abruptly terminating)",
+     "Flower color": "Purple",
+     "Pubescence color": "Gray",
+     "Pod color": "Tan",
+     "Hilum color": "Yellow",
+     "Seed coat color": "Yellow",
+     "Seed coat luster": "Shiny"
+    },
+    "num": {
+     "Seed weight": [
+      5.7,
+      1,
+      "g per 100 seeds"
+     ],
+     "Height": [
+      98.0,
+      1,
+      "cm"
+     ],
+     "Yield": [
+      2.7,
+      1,
+      "Mg/ha"
+     ],
+     "Lodging": [
+      2.0,
+      1,
+      "score, 1 erect to 5 prostrate"
+     ]
+    },
+    "resistant": [],
+    "studies": 1
+   },
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Clear",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of `N8101' small-seeded soybean",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "3",
+    "pages": "22-27",
+    "year": 2009,
+    "authors": "Carter, et. al.",
+    "doi": "10.3198/jpr2008.05.0259crc"
+   }
+  },
+  {
+   "id": "n6202",
+   "name": "N6202",
+   "type": "germplasm",
+   "year": 2009,
+   "year_published": 2010,
+   "era": "diversity",
+   "mg": "VI",
+   "exotic_pct": 50,
+   "exotic": "Nakasennari and Fukuyutaka (Japan) 50%",
+   "tags": [
+    "protein",
+    "food",
+    "exotic",
+    "yield"
+   ],
+   "headline": "High protein, large seed and a half-Japanese pedigree.",
+   "story": "First aimed at the tofu market, N6202 was released instead as a high-protein, large-seeded parent with a diverse pedigree and favourable yield.",
+   "firsts": [],
+   "results": [
+    "Tested as N01-10974 across the southern states, 2002-2007"
+   ],
+   "doc": "article",
+   "reg": "GP-366",
+   "accessions": [
+    {
+     "accid": "PI 658498",
+     "name": "N6202",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+658498",
+     "pedigree": "N6202 is a F4-derived selection from the cross of USDA-ARS cultivar N6201 and USDA-ARS breeding line N95-7390. N6201 is derived from Young x Nakasennari. Breeding line N95-7390 is derived from Young x Fukuyataka. Nakasennari and Fukuyataka are Japanese cultivars. Fukuyataka is derived from the cross of landraces Oka Daizu and Shiro Daizu 3. Nakasennari is derived from the cross of landrace Houjaku and Nema Shirazu.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": true,
+     "explorer": "https://jhgille2.github.io/soybase_grin_pedigree_explorer/#PI658498"
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Clear",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of N6202 soybean germplasm with high protein, favorable yield potential, large seed, and diverse pedigree",
+    "journal": "Journal of plant registrations",
+    "volume": "4",
+    "pages": "73–79",
+    "year": 2010,
+    "authors": "Carter, et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "n7003cn",
+   "name": "N7003CN",
+   "type": "cultivar",
+   "year": 2010,
+   "year_published": 2011,
+   "era": "exotic",
+   "mg": "VII",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "nematode",
+    "yield"
+   ],
+   "headline": "The first public Group VII cultivar resistant to cyst nematode race 2.",
+   "story": "Race 2 (HG type 1.2.5.7) is the dominant cyst nematode in North Carolina. N7003CN resists it along with races 1 and 14, and out-yielded susceptible checks.",
+   "firsts": [
+    "First publicly released Group VII soybean resistant to SCN race 2"
+   ],
+   "results": [
+    "11% more yield than Haskell RR and 2% more than N7002 over 46 Uniform Test environments (2005-2009)",
+    "Markers for rhg1, Rhg4 and Rhg5"
+   ],
+   "doc": "article",
+   "reg": "CV-502",
+   "accessions": [
+    {
+     "accid": "PI 66115",
+     "name": "Winter Mammoth",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+66115",
+     "pedigree": "",
+     "origin": "Collected – England, United Kingdom",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PT",
+    "hilum": "Black",
+    "seed_coat": "yellow"
+   },
+   "citation": {
+    "title": "Registration of ‘N7003CN’maturity-group-VII soybean with high yield and resistance to race 2 (HG Type 1.2. 5.7-) soybean cyst nematode",
+    "journal": "Journal of Plant Registrations",
+    "volume": "5",
+    "pages": "309–317",
+    "year": 2011,
+    "authors": "Carter, et. al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "nc-miller",
+   "name": "NC-Miller",
+   "type": "cultivar",
+   "year": 2011,
+   "year_published": 2012,
+   "era": "exotic",
+   "mg": "V (late)",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "oil",
+    "yield"
+   ],
+   "headline": "A high-oil conventional Group V cultivar.",
+   "story": "Santee × Holladay. NC-Miller yielded with the best conventional varieties in North Carolina while carrying more seed oil than the checks.",
+   "firsts": [],
+   "results": [
+    "Seed oil 216 g/kg vs 197-205 g/kg for AG 5606, 5601T and Osage",
+    "Resistant to Soybean mosaic virus"
+   ],
+   "doc": "article",
+   "reg": "CV-505",
+   "accessions": [
+    {
+     "accid": "PI 665018",
+     "name": "NC-Miller",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+665018",
+     "pedigree": "NC- Miller, previously designated and tested as N02-417, is an F5- derived selection from the cross of cultivars `Santee? and `Holladay?. The maternal parent, Santee, is an F4- derived selection from `Coker 82-622? x `Hutcheson?. Coker 82-622 was derived from `Braxton? x `Coker 368?. Holladay is an F5- derived selection from N77-179 x `Johnston?",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Imp. Black",
+    "seed_coat": "yellow"
+   },
+   "citation": {
+    "title": "Registration of `NC-miller' soybean with high yield and high seed-oil content",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "6",
+    "pages": "294-297",
+    "year": 2012,
+    "authors": "Burton et. al.",
+    "doi": "10.3198/jpr2012.01.0007crc"
+   }
+  },
+  {
+   "id": "n6001",
+   "name": "N6001",
+   "type": "germplasm",
+   "year": 2014,
+   "year_published": 2015,
+   "era": "exotic",
+   "mg": "VI",
+   "exotic_pct": 25,
+   "exotic": "Suzuyutaka (Japan) 25%",
+   "tags": [
+    "exotic",
+    "yield"
+   ],
+   "headline": "An underused Japanese cultivar, Suzuyutaka, improves an adapted U.S. parent.",
+   "story": "Three-quarters Young and one-quarter Suzuyutaka, N6001 out-yielded Young with comparable protein.",
+   "firsts": [
+    "First release derived from Suzuyutaka"
+   ],
+   "results": [
+    "8.9% more yield than Young in the Uniform Tests, with comparable protein"
+   ],
+   "doc": "article",
+   "reg": "GP-396",
+   "accessions": [
+    {
+     "accid": "PI 674170",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+674170",
+     "pedigree": "N6001= 'Young' (PI 508266) x N94-7350 (USDA-ARS breeding line) N94-7350 = Young x 'Suzuyutaka' (PI 561395) Young = 'Davis' (PI 553039) x 'Essex' (PI 548667) Suzuyutaka = 'Karekei52' x 'Oku Shirome' (PI 594243) Karekei52 = 'Nema Shirazu' (PI 594231) x 'Harosoy' (PI 548573) Oku Shirome = 'Nema Shirazu' x 'Nangun Takedate' (PI 594228) Harosoy = 'Mandarin (Ottawa)' (PI 548379) x (Mandarin (Ottawa) x 'AK (Harrow)' (PI 548298))Nema Shirazu = selection out of 'Geden Shirazu' (PI 227557)",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Buff",
+    "seed_coat": "yellow"
+   },
+   "citation": {
+    "title": "Registration of N6001 soybean germplasm with enhanced yield derived from japanese cultivar suzuyutaka",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "9",
+    "pages": "376-381",
+    "year": 2015,
+    "authors": "Carter, et. al.",
+    "doi": "10.3198/jpr2014.09.0057crg"
+   }
+  },
+  {
+   "id": "n6002",
+   "name": "N6002",
+   "type": "germplasm",
+   "year": 2014,
+   "year_published": 2015,
+   "era": "exotic",
+   "mg": "VI",
+   "exotic_pct": 25,
+   "exotic": "Fukuyutaka and Nakasennari (Japan) 25%",
+   "tags": [
+    "exotic",
+    "yield"
+   ],
+   "headline": "Japanese cultivar genes that added yield to Young.",
+   "story": "Young × N6202. A quarter of the pedigree traces to Japanese cultivars Fukuyutaka and Nakasennari, and the line out-yielded both its parents.",
+   "firsts": [],
+   "results": [
+    "8.3% higher yield than Young or N6202 over 39 environments; 97% of NC-Roy"
+   ],
+   "doc": "article",
+   "reg": "GP-397",
+   "accessions": [
+    {
+     "accid": "PI 674171",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+674171",
+     "pedigree": "N6002 = N6202 (PI 658498) x 'Young' (PI 508266) N6202 = N6201 (PI 619615) x N95-7390 (USDA-ARS breeding line) Young = 'Davis' (PI 553039) x 'Essex' (PI 548667) N6201 = Young x 'Nakasennari' (PI 507079) N95-7350 = Young x Fukuyutaka (PI 506675) Nakasennari = 'Houjaku' x 'Nema Shirazu' (PI 594231) Fukuyutaka = 'Oka Daizu' (PI 594241) x 'Shiro Daizu 3' (PI 417319) Nema Shirazu = selection out of landrace 'Geden Shirazu' (PI 227557)",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Imp. Black",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of N6002 soybean germplasm with enhanced yield derived from japanese cultivars fukuyutaka and nakasennari and elevated seed protein content",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "9",
+    "pages": "216-221",
+    "year": 2015,
+    "authors": "Carter, et. al.",
+    "doi": "10.3198/jpr2014.09.0058crg"
+   }
+  },
+  {
+   "id": "n8002",
+   "name": "USDA-N8002",
+   "type": "cultivar",
+   "year": 2015,
+   "year_published": 2016,
+   "era": "exotic",
+   "mg": "VIII",
+   "exotic_pct": 37.5,
+   "exotic": "PI 471938 25%, PI 416937 12.5%",
+   "tags": [
+    "stress",
+    "exotic",
+    "yield",
+    "nfix"
+   ],
+   "headline": "Drought resistance for Group VIII: slow wilting and nitrogen fixation that keeps going under stress.",
+   "story": "N7002 × N98-7265. USDA-N8002 wilts slowly, keeps fixing nitrogen in drought, and limits transpiration when the air is dry, while yielding well across 74 environments.",
+   "firsts": [
+    "First North American Group VIII cultivar with drought resistance and high yield potential",
+    "First U.S. release derived from PI 471938"
+   ],
+   "results": [
+    "Tested in 74 environments across the southeastern U.S."
+   ],
+   "doc": "article",
+   "reg": "CV-519",
+   "accessions": [
+    {
+     "accid": "PI 676972",
+     "name": "USDA-N8002",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+676972",
+     "pedigree": "USDA-N8002 = N7002 (PI 647085) x N98-7265. N7002 = N7001 (PI 615694) x Cook (PI 553045). N7001 = N77-144 x PI 416937. N77-114 = Essex (PI 548667) x N70-2173. N70-2173 = Hampton (PI 614156) x Ransom ( PI 548989). N98-7265 = Hutcheson (PI 518664) x PI 471938",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "Buff",
+    "seed_coat": ""
+   },
+   "citation": {
+    "title": "Registration of `USDA-N8002' soybean cultivar with high yield and abiotic stress resistance traits",
+    "journal": "Journal of Plant Registrations",
+    "volume": "10",
+    "pages": "238-245",
+    "year": 2016,
+    "authors": "Carter, et. al.",
+    "doi": "10.3198/jpr2015.09.0057crc"
+   }
+  },
+  {
+   "id": "usda-mxs-cs1-1-to-usda-mxs-cs1-17",
+   "name": "USDA-Max × Soja Core Set-1",
+   "type": "germplasm set",
+   "year": 2017,
+   "year_published": 2019,
+   "era": "exotic",
+   "mg": "VII and earlier",
+   "exotic_pct": 50,
+   "exotic": "G. soja PI 366122 50% by pedigree",
+   "tags": [
+    "exotic",
+    "research"
+   ],
+   "headline": "Seventeen sister lines that together carry almost all of a wild soybean genome.",
+   "story": "Lodging-resistant N7103 crossed with wild soybean PI 366122 produced a family of breeding lines released as a set, so that breeders could draw on wild alleles without starting from the wild plant.",
+   "firsts": [
+    "Wild soybean alleles packaged as an adapted core set for North American breeding"
+   ],
+   "results": [
+    "Individual lines carry 21-40% wild-soybean alleles (2455 SNPs)",
+    "5, 10 and 17 lines capture 83%, 98% and 99% of the wild-derived alleles"
+   ],
+   "doc": "article",
+   "reg": "GP-417, GP-433",
+   "accessions": [
+    {
+     "accid": "PI 689053",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689053",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689054",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689054",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689055",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689055",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689056",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689056",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689057",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689057",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689058",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689058",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689059",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689059",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689060",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689060",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689061",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689061",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689062",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689062",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689063",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689063",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689064",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689064",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689065",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689065",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689066",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689066",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689067",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689067",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689068",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689068",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    },
+    {
+     "accid": "PI 689069",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689069",
+     "pedigree": "USDA-Max x Soja Core Set-1 is derived from a bi-parental cross between USDA-ARS cultivar ‘N7103’ (PI 615695 and wild soybean PI 366122. PI 366122 is a maturity group IV accession fromJapan. N7103 is a small-seeded and extremely lodging resistant MG VII cultivar derived from breeding line NTCPR90-143 x ‘Pearl’ (PI 583367). NTCPR90-143 was derived from cultivar ‘GaSoy 17’ x ‘Vance’ (PI 553048). Pearl was derived from G80-1515 x ‘Vance’. G80-1515 was derived from ‘Pickett 71’ x ‘Bedford’.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "various",
+    "hilum": "",
+    "seed_coat": "various"
+   },
+   "citation": {
+    "title": "Registration of USDA-Max x Soja core set-1: Recovering 99% of wild soybean genome from PI 366122 in 17 agronomic interspecific germplasm lines",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "13",
+    "pages": "217-236",
+    "year": 2019,
+    "authors": "Eickholt, et., al.",
+    "doi": "10.3198/jpr2017.09.0059crg"
+   }
+  },
+  {
+   "id": "usda-n6003lp",
+   "name": "USDA-N6003LP",
+   "type": "germplasm",
+   "year": 2019,
+   "year_published": 2019,
+   "era": "exotic",
+   "mg": "VI (early)",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "nutrition",
+    "yield"
+   ],
+   "headline": "Low-phytate seed for better phosphorus use in poultry and swine feed.",
+   "story": "A backcross of the low-phytate donor CX1834 into NC-Roy. Less phytate means more of the seed's phosphorus is available to monogastric animals and less ends up in manure.",
+   "firsts": [],
+   "results": [
+    "60% lower phytate and 4.8 times more inorganic phosphorus than NC-Roy",
+    "About 5 days earlier, larger seed and better lodging resistance than NC-Roy"
+   ],
+   "doc": "article",
+   "reg": "GP-435",
+   "accessions": [
+    {
+     "accid": "PI 689999",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+689999",
+     "pedigree": "",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of USDA-N6003LP soybean germplasm with low seed phytate",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "13",
+    "pages": "427-432",
+    "year": 2019,
+    "authors": "Sungoo Lee, et.al.",
+    "doi": "10.3198/jpr2018.09.0064crg"
+   }
+  },
+  {
+   "id": "usda-n6004",
+   "name": "USDA-N6004",
+   "type": "germplasm",
+   "year": 2019,
+   "year_published": 2020,
+   "era": "exotic",
+   "mg": "VI (late)",
+   "exotic_pct": 50,
+   "exotic": "Blue Side (Japan) 50%",
+   "tags": [
+    "exotic",
+    "yield",
+    "food"
+   ],
+   "headline": "Half of its genes from the large-seeded Japanese cultivar Blue Side.",
+   "story": "Bred to widen the genetic base, USDA-N6004 kept the yield and maturity of its adapted parent NC-Roy while adding Blue Side's large seed.",
+   "firsts": [
+    "First U.S. release derived from Blue Side"
+   ],
+   "results": [
+    "99% of NC-Roy over 35 Uniform Test environments, 2 days earlier, 3.9 g heavier per 100 seeds"
+   ],
+   "doc": "article",
+   "reg": "GP-441",
+   "accessions": [
+    {
+     "accid": "PI 692264",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+692264",
+     "pedigree": "USDA-N6004 (tested as experimental line N09-12273) is an F4--derived selection from the cross of Blue-Side x NC-Roy. Blue­ Side is from Japan and has been used for commercial edamame production in the Republic of China. Blue Side is a large­ seeded Maturity Group (MG) V, indeterminate cultivar with purple flowers, tawny pubescence, and green seed coat color. NC­ Roy is a determinate late MG VI cultivar with white flowers and gray pubescence and is a selection from 'Holladay' x 'Brim'.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of USDA-N6004 soybean germplasm derived from japanese cultivar blue side",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "14",
+    "pages": "437-444",
+    "year": 2020,
+    "authors": "Bagherzadi et. al.",
+    "doi": "10.1002/plr2.20064"
+   }
+  },
+  {
+   "id": "usda-n7004",
+   "name": "USDA-N7004",
+   "type": "germplasm",
+   "year": 2019,
+   "year_published": 2020,
+   "era": "exotic",
+   "mg": "VII (late)",
+   "exotic_pct": 25,
+   "exotic": "Tamahikari (PI 423897, Japan) 25%",
+   "tags": [
+    "protein",
+    "exotic",
+    "yield"
+   ],
+   "headline": "Elevated protein from a Tamahikari-derived parent, at near-check yield.",
+   "story": "From NTCPR01-163 (Dillon × Tamahikari) × N03-832, USDA-N7004 combines good yield with seed protein above the Group VII checks.",
+   "firsts": [],
+   "results": [
+    "97% and 94% of N7003CN and NC-Wilder over 27 Uniform Test environments",
+    "Seed protein 421 g/kg"
+   ],
+   "doc": "article",
+   "reg": "GP-438",
+   "accessions": [
+    {
+     "accid": "PI 692263",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+692263",
+     "pedigree": "USDA-N7004 is derived from a cross of USDA-ARS breeding lines NTCPR01-163 × N03-832. NTCPR01-163 was derived from the cross of cultivars Dillon (PI 592756) × Tamahikari. N03-832 was derived from a cross of USDA-ARS breeding line N94-537 × K1424. N94-537 is derived from a hybridization of cultivars Cook (PI 553045) × Clifford (PI 596414). K1424 was derived from a cross of cultivars Hutcheson (PI 518664) × Asgrow A4715 (PI 539936).",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of USDA-N7004 soybean germplasm with good yield, elevated seed protein, and 25% exotic pedigree from Tamahikari",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "14",
+    "pages": "431-436",
+    "year": 2020,
+    "authors": "NcNeece, et. al.",
+    "doi": "10.1002/plr2.20039"
+   }
+  },
+  {
+   "id": "usda-n6005",
+   "name": "USDA-N6005",
+   "type": "germplasm",
+   "year": 2021,
+   "year_published": 2021,
+   "era": "exotic",
+   "mg": "VI (early)",
+   "exotic_pct": 25,
+   "exotic": "Tamahikari (Japan) 25%",
+   "tags": [
+    "protein",
+    "yield",
+    "exotic"
+   ],
+   "headline": "High yield and high meal protein together, a combination breeders rarely get.",
+   "story": "A quarter Tamahikari, USDA-N6005 matched or slightly beat the Group VI checks for yield, stood better than them, and carried about three percentage points more seed protein.",
+   "firsts": [
+    "First Group VI release derived from Tamahikari"
+   ],
+   "results": [
+    "102-103% of NC-Dunphy, NC-Dilday and NC-Roy in the Southern Uniform Tests (2017-2018)",
+    "Seed protein 424 g/kg vs 392 and 383 g/kg for NC-Dunphy and NC-Dilday; estimated meal protein 49.0%",
+    "Lodging 1.5 vs 2.5-2.6 for the checks"
+   ],
+   "doc": "article",
+   "reg": "GP-442",
+   "accessions": [
+    {
+     "accid": "PI 696388",
+     "name": "",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+696388",
+     "pedigree": "USDA-N6005 was developed by hybridization of USDA-ARS breeding lines NTCPR01-163 × N03-832. NTCPR01-163 = ‘Dillon’ × Tamahikari (PI 423897). Tamahikari is a MG V cultivar from the cross of ‘Souga Zairai’ × ‘Chuu Teppou’ (USDA-ARS National Genetic Resources Program, 2019). N03-832 is from the cross of N94-537 × K1424. N94-537 is from the cross of ‘Cook’ × ‘Clifford’. K1424 is from the cross of ‘Hutcheson’ × ‘Asgrow A4715’ (PI 539936).",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PT",
+    "hilum": "",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of USDA-N6005 germplasm combining high yield, elevated protein, and 25% pedigree from Japanese cultivar Tamahikari",
+    "journal": "Journal of Plant Registrations",
+    "volume": "15",
+    "pages": "388–394",
+    "year": 2021,
+    "authors": "Mian, et.al.",
+    "doi": null
+   }
+  },
+  {
+   "id": "usda-n7005",
+   "name": "USDA-N7005",
+   "type": "germplasm",
+   "year": 2021,
+   "year_published": 2022,
+   "era": "exotic",
+   "mg": "VII (early)",
+   "exotic_pct": 62.5,
+   "exotic": "Tamahikari (Japan) 50%, PI 416937 (Japan) 12.5%",
+   "tags": [
+    "exotic",
+    "yield",
+    "stress",
+    "oil"
+   ],
+   "headline": "Five-eighths Japanese pedigree, and it out-yielded the checks.",
+   "story": "USDA-N7002 crossed with the Japanese cultivar Tamahikari: a line whose pedigree is mostly outside the historical U.S. genetic base, yet it yielded above the checks in both the Diversity and Uniform trials.",
+   "firsts": [
+    "Second U.S. public release derived from Tamahikari"
+   ],
+   "results": [
+    "108% of check yield (p < 0.05) across 13 Diversity Trial and 19 Uniform Test environments"
+   ],
+   "doc": "article",
+   "reg": "GP-457",
+   "accessions": [
+    {
+     "accid": "PI 699962",
+     "name": "USDA-N7005",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+699962",
+     "pedigree": "USDA-N7005 was derived from a hybridization of USDA-N7002 (PI 647085) × Tamahikari (PI 423987). Tamahikari is a MG V cultivar from Nagano, Japan. USDA-N7002 is a determinate group MG VII cultivar which was derived from the hybridization of the USDA-ARS cultivar N7001 × Cook. USDA-N7001 is derived from the hybridization of N77-114 × Japanese PI 416937. N77-114 was developed from Essex × N70-2173. N70-2173 is derived from Hampton (PI 614156) × Ransom (Brim and Elledge, 1973). Hampton is derived from Lee (Johnson, 1958) × Majos (PI 458697)",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PG",
+    "hilum": "",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of USDA-N7005 soybean germplasm with high yield and 62.5% pedigree from Japanese accessions Tamahikari and PI 416937",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "16",
+    "pages": "641-648",
+    "year": 2022,
+    "authors": "Bagherzadi et. al.",
+    "doi": "10.1002/plr2.20209"
+   }
+  },
+  {
+   "id": "usda-n6006",
+   "name": "USDA-N6006",
+   "type": "germplasm",
+   "year": 2023,
+   "year_published": 2024,
+   "era": "exotic",
+   "mg": "VI (early)",
+   "exotic_pct": null,
+   "exotic": "",
+   "tags": [
+    "stress",
+    "yield",
+    "oil"
+   ],
+   "headline": "Flood tolerance, high yield and lodging resistance in one early Group VI line.",
+   "story": "Selected from N05-741 × N05-196, USDA-N6006 held its yield level with the region's best lodging-resistant checks while standing up to repeated flooding tests in North Carolina. It also carries elevated seed oil.",
+   "firsts": [
+    "First publicly released Group VI germplasm combining flood tolerance with high yield, lodging resistance and elevated oil"
+   ],
+   "results": [
+    "3393 kg/ha over 19 Southern Uniform Test environments (2017-2018), level with NC-Dunphy (3427) and NC-Dilday (3475)",
+    "Flooding scores equal to or better than four flood-tolerant controls at V4 and R1 over five years"
+   ],
+   "doc": "article",
+   "reg": "GP-527",
+   "accessions": [
+    {
+     "accid": "PI 704140",
+     "name": "USDA-N6006",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+704140",
+     "pedigree": "USDA-N6006 is an F4 derived, maturity group (MG) VI line from a cross of N05-741 × N05-196. N05-741 is a selection from the cross ‘Holladay’ (Burton et al., 1996) × G96-2272. Holladay is an early MG V cultivar developed by the USDA-ARS from the cross N77-179 x ‘Johnston’. N77-179 is a USDA-ARS breeding line developed from a cross of N70-1549 x N72-3213. Johnston is a MG VIII cultivar released by the USDA-ARS derived from the cross N70-2173 x ‘Hutton’. G96-2272 is a breeding line developed at the University of Georgia (UGA) in Athens, GA derived from a cross between DPL 3776 and G86-1267. DPL-3776 resulted from a cross of Asgrow A7986 x Asgrow A5980. G86-1267 is a breeding line from UGA developed from D76-9665 and ‘Braxton’. N05-196 resulted from a cross of V93-3114 × N97-61. Parents of V93-3114 were FFR-544 and ‘Hutcheson’ (Buss et al., 1988). FFR-544 is a variety cultivar from FFR Cooperative. Hutcheson is a MG V cultivar derived from the cross of V68-1034 x ‘Essex’, developed by the Virginia Agricultural Experiment Station. N97-61 resulted from a cross of N90-541 × N90-1101. N90-541 was derived from a cross between ’Hutcheson’ and N80-1014 (Kenty and Mosley, 1994). N90-1101 was a selection from the cross ‘Brim’ (Burton et al., 1994) × N80-777.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "WG",
+    "hilum": "Buff",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of USDA-N6006 soybean germplasm combining high yield, flood tolerance, and elevated oil content",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "18",
+    "pages": "436-443",
+    "year": 2024,
+    "authors": "Mian et. al.",
+    "doi": "10.1002/plr2.20358"
+   }
+  },
+  {
+   "id": "usda-n7006",
+   "name": "USDA-N7006",
+   "type": "germplasm",
+   "year": 2023,
+   "year_published": 2023,
+   "era": "exotic",
+   "mg": "VII",
+   "exotic_pct": 37.5,
+   "exotic": "PI 416937 (Japan) 12.5%, PI 407859-2 (South Korea) 25%",
+   "tags": [
+    "stress",
+    "exotic",
+    "yield"
+   ],
+   "headline": "Drought tolerance from a Korean landrace never before used in North American breeding.",
+   "story": "A cross of breeding lines TCPR01-83 and N01-11136, USDA-N7006 brings in 25% of its pedigree from the South Korean landrace PI 407859-2 and 12.5% from the Japanese landrace PI 416937, with drought tolerance and near-check yield.",
+   "firsts": [
+    "First North American soybean release derived from PI 407859-2"
+   ],
+   "results": [
+    "Tested in 57 environments across the Southeast, 2015-2021"
+   ],
+   "doc": "article",
+   "reg": "GP-525",
+   "accessions": [
+    {
+     "accid": "PI 702948",
+     "name": "N09-13890",
+     "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?accid=PI+702948",
+     "pedigree": "USDA-N7006 (previously designated as N09-13890) originated from a hybridization between N01-11136 and TCPR01-83. USDA-N7006 derives 37.5% of its pedigree from drought tolerant PI 416937 (12.5%) and PI 407859-2 (25%). TCPR01-83 is an offspring of drought tolerant line PI 407859-2 and Hutcheson (Buss et al., 1988). N01-11136 is derived from a hybridization between slow-wilting USDA-ARS breeding lines NTCPR94-5157 and N96-7031. NTCPR94-5157 was developed from a cross of ‘Davis’ (Caviness and Walters, 1966) and USDA-ARS breeding line N73-1102. N73-1102 is derived from a hybridization between ‘Tracy’ (Hartwig, 1974) and ‘Ransom’ (Brim and Elledge, 1973). N96-7031 is derived from the hybridization of USDA-ARS cultivar N7001 (Carter et al., 2003) and USDA-ARS breeding line N90-7241. N7001 is the progeny of slow-wilting PI 416937 and USDA-ARS breeding line N77-114. N77-114 is derived from a cross between ‘Essex’ (Smith and Camper, 1973) and N70-2153. The parents of N70-2173 were ‘Hampton’ (Brim and Elledge, 1973) x ‘Ransom.’ N90-7241 is derived from the hybridization of GaSoy 17 (Baker and Harris, 1979) and PI 416937.",
+     "origin": "Developed – North Carolina, United States",
+     "soysnp50k": false,
+     "explorer": null
+    }
+   ],
+   "traits": null,
+   "described": {
+    "flower_pubescence": "PT",
+    "hilum": "Black",
+    "seed_coat": "Yellow"
+   },
+   "citation": {
+    "title": "Registration of USDA-N7006 soybean germplasm with increased tolerance to drought stress and 37.5% pedigree from Asian accessions PI 416937 and PI 407859-2",
+    "journal": "JOURNAL OF PLANT REGISTRATIONS",
+    "volume": "17",
+    "pages": "573-579",
+    "year": 2023,
+    "authors": "Fallen et.al.",
+    "doi": "10.1002/plr2.20323"
+   }
+  }
+ ]
+}
