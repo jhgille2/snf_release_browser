@@ -6,4 +6,4 @@ The Raleigh soybean programme has released cultivars for farmers and germplasm f
 
 The balance between cultivars and germplasm changed with it. Since 2010, 10 of 13 releases have been germplasm: lines released for their genes, to be crossed into other programmes, rather than varieties for planting.
 
-Each chapter below follows one thread. The gallery shows every release, and the trends page charts the threads over time.
+Each chapter below follows one thread through the releases.

@@ -44,7 +44,7 @@ CH = [
              f"The balance between cultivars and germplasm changed with it. Since 2010, {post2010_gp} of {len(post2010)} releases "
              "have been germplasm: lines released for their genes, to be crossed into other programmes, rather than varieties "
              "for planting.",
-             "Each chapter below follows one thread. The gallery shows every release, and the trends page charts the threads over time.",
+             "Each chapter below follows one thread through the releases.",
          ], releases=[]),
     dict(id="foundations", title="Foundations: adapted varieties and borrowed resistance",
          lede="Roanoke, Jackson, Dare, Pickett, Pickett 71 and Ransom.",
@@ -150,12 +150,20 @@ for ch in CH:
     table = f"\n\n| Release | Year | Type | Why it was released |\n|---|---|---|---|\n{rows}\n" if rows else ""
     (wiki / fn).write_text(f"# {ch['title']}\n\n*{ch['lede']}*\n\n" + "\n\n".join(md(p) for p in ch["body"]) + table, encoding="utf8")
     pages.append((ch["title"], fn[:-3]))
+def era_md(e):
+    rs = [r for r in rel if r["era"] == e["id"]]
+    a, b = max(e["years"][0], min(years)), ("present" if e["years"][1] > max(years) else e["years"][1])
+    return f"### {e['title']} ({a}-{b})\n\n{e['blurb']}\n\n" + ", ".join(f"[{r['name']}]({SITE}#r-{r['id']})" for r in rs)
+
+
 allrows = "\n".join(f"| {r['year'] or ''} | [{r['name']}]({SITE}#r-{r['id']}) | {r['type']} | {r['mg'] or ''} | "
                     f"{', '.join(D['goals'][g] for g in r['tags'])} |" for r in rel)
 (wiki / "Home.md").write_text(
     "# Soybean releases of the USDA-ARS Raleigh unit\n\n"
     f"A narrative history of {len(rel)} soybean cultivar and germplasm releases, {min(years)}-{max(years)}, written from the "
-    f"registration articles and public USDA records. The interactive gallery is at {SITE}.\n\n## Chapters\n\n"
+    f"registration articles and public USDA records. An interactive version with charts is at {SITE}.\n\n## Eras\n\n"
+    + "\n\n".join(era_md(e) for e in D["eras"])
+    + "\n\n## Chapters\n\n"
     + "\n".join(f"- [{t_}]({f})" for t_, f in pages)
     + "\n\n## All releases\n\n| Year | Release | Type | MG | Breeding goals |\n|---|---|---|---|---|\n" + allrows + "\n", encoding="utf8")
 (wiki / "_Sidebar.md").write_text("**Chapters**\n\n- [Home](Home)\n" + "\n".join(f"- [{t_}]({f})" for t_, f in pages) + "\n", encoding="utf8")
